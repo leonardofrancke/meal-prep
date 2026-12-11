@@ -3,7 +3,7 @@
   'use strict';
   const C = window.Core;
   const KEY = 'mealprep-v2', PREV = 'mealprep-v2-prev', PRE_UPDATE = 'mealprep-v2-preupdate', HINT = 'mealprep-install-hint', TIP = 'mealprep-tipoff';
-  const VERSION = '2.1.0';
+  const VERSION = '2.1.1';
   const FMT_ORDER = ['Rice bowl', 'Curry', 'Pasta', 'Soup & chili', 'Burrito', 'Sandwich & wrap', 'Potato plate', 'Salad & noodles', 'Breakfast', 'Smoothie', 'Snack', 'Side'];
   const KIND = { night: 'Night before', long: 'Long cook', oven: 'Oven', rice: 'Rice', pasta: 'Pasta', stove: 'Stovetop', simmer: 'Simmer', cold: 'No-cook prep', pack: 'Portion & store', fresh: 'Cook' };
   const TITLES = { plan: 'Plan', have: 'Pantry check', buy: 'Shopping list', cook: 'Prep day', more: 'More' };
@@ -603,10 +603,7 @@
       }
       case 'copy-link': copyText(location.origin + location.pathname + '#plan=' + C.encodePlan(S.plan), 'Plan link copied'); return;
       case 'dismiss-hint': localStorage.setItem(HINT, '1'); render(); return;
-      case 'update':
-        // keep a copy of the data exactly as it was before the update, in addition to the daily safety copy
-        try { saveNow(); localStorage.setItem(PRE_UPDATE, localStorage.getItem(KEY) || ''); localStorage.setItem(PRE_UPDATE + '-t', String(Date.now())); } catch (e) {}
-        if (swReg && swReg.waiting) swReg.waiting.postMessage('skipWaiting'); return;
+      case 'update': applyUpdate(); return;
       case 'wipe': if (!confirm('Erase all meal prep data on this device? This can’t be undone unless you have a backup.')) return;
         for (const k of [KEY, PREV, PREV + '-day', PREV + '-t', PRE_UPDATE, PRE_UPDATE + '-t']) localStorage.removeItem(k); S = C.defaultState(); saveNow(); render(false); toast('Erased'); return;
       default: return;
@@ -655,16 +652,31 @@
     const names = Object.keys(plan).map(id => lib.byId[id].name).join(', ');
     if (confirm(`Load the shared week?\n\n${names}\n\nThis replaces your current meal selection.`)) { S.plan = plan; saveNow(); notices.push('Shared week loaded.'); }
   }
+  function busy() {
+    const a = document.activeElement;
+    return $('sheet').open || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && a.type !== 'checkbox');
+  }
+  function applyUpdate() {
+    if (!swReg || !swReg.waiting) return;
+    // keep a copy of the data exactly as it was before the update, in addition to the daily safety copy
+    try { saveNow(); localStorage.setItem(PRE_UPDATE, localStorage.getItem(KEY) || ''); localStorage.setItem(PRE_UPDATE + '-t', String(Date.now())); sessionStorage.setItem('mealprep-updated', VERSION); } catch (e) {}
+    swReg.waiting.postMessage('skipWaiting');
+  }
   function registerSW() {
     if (!('serviceWorker' in navigator) || !(location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) return;
     navigator.serviceWorker.register('sw.js').then(reg => {
       swReg = reg;
-      const changed = () => { updateChrome(); if (tab === 'more' || tab === 'plan') render(); };
+      // New versions install themselves: data is saved first (plus a pre-update copy), then the page reloads.
+      // If you're in the middle of typing or reading a recipe, it waits and shows an Update button instead.
+      const changed = () => { if (!busy()) return applyUpdate(); updateChrome(); if (tab === 'more' || tab === 'plan') render(); };
       if (reg.waiting) changed();
       reg.addEventListener('updatefound', () => { const w = reg.installing; if (w) w.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) changed(); }); });
       setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000);
       // Home Screen apps are often resumed rather than reopened, so also check for updates when brought back.
-      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') reg.update().catch(() => {});
+        else if (reg.waiting) applyUpdate();   // leaving the app is a safe moment to switch
+      });
     }).catch(() => {});
     // Reload only when an update replaces a running version — not on the very first install.
     // The first install also fires controllerchange; only later changes (an update) reload.
@@ -700,6 +712,7 @@
     saveNow();
     render(false);
     registerSW();
+    try { if (sessionStorage.getItem('mealprep-updated')) { sessionStorage.removeItem('mealprep-updated'); setTimeout(() => toast('Updated to the latest version'), 400); } } catch (e) {}
     window.__mealprep = { get state() { return S; }, lib, core: C };   // for testing/debugging
   }
   start();

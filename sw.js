@@ -1,6 +1,6 @@
 /* Offline support. Only this app's caches (PREFIX) are touched, since other GitHub Pages sites share the origin. Bump VERSION whenever you deploy changed files so devices pick up the update. */
 const PREFIX = 'mealprep-';
-const VERSION = PREFIX + '2.1.0';
+const VERSION = PREFIX + '2.1.1';
 const ASSETS = ['./', 'index.html', 'app.js', 'core.js', 'library.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png',
   'fonts/atkinson-hyperlegible-next.woff2'];
