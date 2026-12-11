@@ -1,0 +1,5680 @@
+{
+ "version": 2,
+ "updated": "2026-12-10",
+ "items": {
+  "Chicken thighs": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "boneless, skinless",
+   "n": [
+    549,
+    89,
+    0,
+    19,
+    0
+   ],
+   "buy": {
+    "loose": 0.25,
+    "d": "by weight"
+   },
+   "keep": "raw-short"
+  },
+  "Chicken breast": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "boneless, skinless",
+   "n": [
+    545,
+    102,
+    0,
+    12,
+    0
+   ],
+   "buy": {
+    "loose": 0.25,
+    "d": "by weight"
+   },
+   "keep": "raw-short"
+  },
+  "Ground beef": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "90–93% lean",
+   "n": [
+    799,
+    91,
+    0,
+    45,
+    0
+   ],
+   "buy": {
+    "pk": 1,
+    "u": "pack",
+    "pl": "packs",
+    "d": "1 lb"
+   },
+   "keep": "raw-short"
+  },
+  "Ground turkey": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "93% lean",
+   "n": [
+    680,
+    86,
+    0,
+    36,
+    0
+   ],
+   "buy": {
+    "pk": 1,
+    "u": "pack",
+    "pl": "packs",
+    "d": "1 lb"
+   },
+   "keep": "raw-short"
+  },
+  "Flank steak": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "or skirt / sirloin",
+   "n": [
+    700,
+    96,
+    0,
+    32,
+    0
+   ],
+   "buy": {
+    "loose": 0.25,
+    "d": "by weight"
+   },
+   "keep": "raw-whole"
+  },
+  "Sirloin steak": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "top sirloin",
+   "n": [
+    680,
+    98,
+    0,
+    30,
+    0
+   ],
+   "buy": {
+    "loose": 0.25,
+    "d": "by weight"
+   },
+   "keep": "raw-whole"
+  },
+  "Pork shoulder": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "boneless (pork butt)",
+   "n": [
+    850,
+    80,
+    0,
+    57,
+    0
+   ],
+   "buy": {
+    "loose": 0.5,
+    "d": "by weight"
+   },
+   "keep": "raw-whole"
+  },
+  "Pork tenderloin": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "usually 1–1¼ lb each",
+   "n": [
+    545,
+    95,
+    0,
+    16,
+    0
+   ],
+   "buy": {
+    "loose": 0.25,
+    "d": "by weight"
+   },
+   "keep": "raw-whole"
+  },
+  "Salmon": {
+   "unit": "lb",
+   "cat": "Meat & seafood",
+   "d": "skinless fillets, fresh or frozen",
+   "n": [
+    850,
+    92,
+    0,
+    52,
+    0
+   ],
+   "buy": {
+    "loose": 0.25,
+    "d": "by weight"
+   },
+   "keep": "raw-short"
+  },
+  "Extra-firm tofu": {
+   "unit": "oz",
+   "cat": "Meat & seafood",
+   "d": "",
+   "n": [
+    26,
+    2.8,
+    0.6,
+    1.5,
+    0.3
+   ],
+   "buy": {
+    "pk": 14,
+    "u": "block",
+    "pl": "blocks",
+    "d": "14 oz"
+   },
+   "conv": {
+    "block": 14
+   },
+   "keep": "dairy"
+  },
+  "Lime": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    10,
+    0,
+    3,
+    0,
+    0.3
+   ],
+   "conv": {
+    "tbsp": 0.5
+   },
+   "keep": "produce",
+   "pl": "Limes"
+  },
+  "Lemon": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    12,
+    0,
+    4,
+    0,
+    0.3
+   ],
+   "conv": {
+    "tbsp": 0.3333333333333333
+   },
+   "keep": "produce",
+   "pl": "Lemons"
+  },
+  "Orange": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    62,
+    1.2,
+    15,
+    0.2,
+    3
+   ],
+   "keep": "produce",
+   "pl": "Oranges"
+  },
+  "English cucumber": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    60,
+    2.6,
+    14,
+    0.4,
+    2
+   ],
+   "keep": "produce",
+   "pl": "English cucumbers"
+  },
+  "Avocado": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    240,
+    3,
+    13,
+    22,
+    10
+   ],
+   "keep": "produce",
+   "pl": "Avocados"
+  },
+  "Red onion": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    60,
+    1.5,
+    14,
+    0,
+    2
+   ],
+   "keep": "shelf-produce",
+   "pl": "Red onions"
+  },
+  "Yellow onion": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    45,
+    1.2,
+    10,
+    0,
+    1.9
+   ],
+   "keep": "shelf-produce",
+   "pl": "Yellow onions"
+  },
+  "Apple": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    95,
+    0.5,
+    25,
+    0.3,
+    4
+   ],
+   "keep": "produce",
+   "pl": "Apples"
+  },
+  "Banana": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    105,
+    1.3,
+    27,
+    0.4,
+    3
+   ],
+   "keep": "produce",
+   "pl": "Bananas"
+  },
+  "Bell pepper": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    30,
+    1,
+    7,
+    0.3,
+    2.5
+   ],
+   "keep": "produce",
+   "pl": "Bell peppers"
+  },
+  "Jalapeño": {
+   "unit": "each",
+   "cat": "Produce",
+   "n": [
+    4,
+    0.1,
+    0.9,
+    0,
+    0.4
+   ],
+   "keep": "produce",
+   "pl": "Jalapeños"
+  },
+  "Carrot": {
+   "unit": "each",
+   "cat": "Produce",
+   "d": "medium",
+   "n": [
+    25,
+    0.6,
+    6,
+    0.1,
+    1.7
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "1 lb bag",
+    "pl": "1 lb bags",
+    "d": "about 6 carrots"
+   },
+   "keep": "produce",
+   "pl": "Carrots"
+  },
+  "Potatoes": {
+   "unit": "lb",
+   "cat": "Produce",
+   "d": "Yukon gold",
+   "n": [
+    350,
+    9,
+    79,
+    0.4,
+    6
+   ],
+   "buy": {
+    "loose": 0.5,
+    "d": "loose or bagged"
+   },
+   "keep": "shelf-produce"
+  },
+  "Sweet potatoes": {
+   "unit": "lb",
+   "cat": "Produce",
+   "n": [
+    390,
+    7,
+    91,
+    0.2,
+    14
+   ],
+   "buy": {
+    "loose": 0.5,
+    "d": "loose"
+   },
+   "keep": "shelf-produce"
+  },
+  "Garlic": {
+   "unit": "clove",
+   "cat": "Produce",
+   "n": [
+    4,
+    0.2,
+    1,
+    0,
+    0.1
+   ],
+   "buy": {
+    "pk": 10,
+    "u": "head",
+    "pl": "heads",
+    "d": "about 10 cloves"
+   },
+   "conv": {
+    "tbsp": 3
+   },
+   "keep": "shelf-produce"
+  },
+  "Fresh ginger": {
+   "unit": "tbsp",
+   "cat": "Produce",
+   "d": "grated",
+   "n": [
+    5,
+    0.1,
+    1,
+    0,
+    0.1
+   ],
+   "buy": {
+    "pk": 3,
+    "u": "knob",
+    "pl": "knobs",
+    "d": "3-inch piece"
+   },
+   "keep": "produce"
+  },
+  "Lemongrass paste": {
+   "unit": "tbsp",
+   "cat": "Produce",
+   "d": "tube; or 1 fresh stalk ≈ 1½ tbsp minced",
+   "n": [
+    15,
+    0,
+    3,
+    0.5,
+    0
+   ],
+   "buy": {
+    "pk": 7,
+    "u": "tube",
+    "pl": "tubes",
+    "d": "4 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "Cilantro": {
+   "unit": "cup",
+   "cat": "Produce",
+   "d": "chopped",
+   "n": [
+    4,
+    0.3,
+    0.6,
+    0.1,
+    0.5
+   ],
+   "buy": {
+    "pk": 1,
+    "u": "bunch",
+    "pl": "bunches",
+    "d": ""
+   },
+   "keep": "herb"
+  },
+  "Parsley": {
+   "unit": "cup",
+   "cat": "Produce",
+   "d": "chopped",
+   "n": [
+    22,
+    1.8,
+    3.8,
+    0.5,
+    2
+   ],
+   "buy": {
+    "pk": 1,
+    "u": "bunch",
+    "pl": "bunches",
+    "d": ""
+   },
+   "keep": "herb"
+  },
+  "Dill": {
+   "unit": "cup",
+   "cat": "Produce",
+   "d": "chopped",
+   "n": [
+    4,
+    0.3,
+    0.6,
+    0.1,
+    0.2
+   ],
+   "buy": {
+    "pk": 0.75,
+    "u": "bunch",
+    "pl": "bunches",
+    "d": ""
+   },
+   "keep": "herb"
+  },
+  "Mint": {
+   "unit": "cup",
+   "cat": "Produce",
+   "d": "chopped",
+   "n": [
+    6,
+    0.4,
+    1,
+    0.1,
+    0.8
+   ],
+   "buy": {
+    "pk": 0.75,
+    "u": "bunch",
+    "pl": "bunches",
+    "d": ""
+   },
+   "keep": "herb"
+  },
+  "Basil": {
+   "unit": "cup",
+   "cat": "Produce",
+   "d": "leaves; Thai or Italian",
+   "n": [
+    5,
+    0.6,
+    0.6,
+    0.1,
+    0.4
+   ],
+   "buy": {
+    "pk": 0.75,
+    "u": "bunch",
+    "pl": "bunches",
+    "d": "or 2 small clamshells"
+   },
+   "keep": "herb"
+  },
+  "Green onions": {
+   "unit": "cup",
+   "cat": "Produce",
+   "d": "sliced",
+   "n": [
+    32,
+    1.8,
+    7,
+    0.2,
+    2.6
+   ],
+   "buy": {
+    "pk": 1,
+    "u": "bunch",
+    "pl": "bunches",
+    "d": ""
+   },
+   "keep": "herb"
+  },
+  "Spinach": {
+   "unit": "oz",
+   "cat": "Produce",
+   "d": "baby spinach / super greens",
+   "n": [
+    7,
+    0.8,
+    1,
+    0.1,
+    0.6
+   ],
+   "buy": {
+    "pk": 5,
+    "u": "container",
+    "pl": "containers",
+    "d": "5 oz"
+   },
+   "keep": "herb"
+  },
+  "Cherry tomatoes": {
+   "unit": "oz",
+   "cat": "Produce",
+   "n": [
+    5,
+    0.25,
+    1.1,
+    0.1,
+    0.3
+   ],
+   "buy": {
+    "pk": 10,
+    "u": "pint",
+    "pl": "pints",
+    "d": "10–12 oz"
+   },
+   "keep": "produce"
+  },
+  "Broccoli": {
+   "unit": "oz",
+   "cat": "Produce",
+   "d": "florets",
+   "n": [
+    10,
+    0.8,
+    2,
+    0.1,
+    0.7
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "bag",
+    "pl": "bags",
+    "d": "12 oz florets"
+   },
+   "keep": "produce"
+  },
+  "Coleslaw mix": {
+   "unit": "oz",
+   "cat": "Produce",
+   "d": "shredded cabbage + carrot",
+   "n": [
+    7,
+    0.4,
+    1.6,
+    0,
+    0.7
+   ],
+   "buy": {
+    "pk": 14,
+    "u": "bag",
+    "pl": "bags",
+    "d": "14 oz"
+   },
+   "keep": "herb"
+  },
+  "Romaine": {
+   "unit": "oz",
+   "cat": "Produce",
+   "n": [
+    5,
+    0.3,
+    1,
+    0,
+    0.6
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "heart",
+    "pl": "hearts",
+    "d": "about 6 oz"
+   },
+   "keep": "herb"
+  },
+  "Green beans": {
+   "unit": "oz",
+   "cat": "Produce",
+   "d": "trimmed",
+   "n": [
+    9,
+    0.5,
+    2,
+    0,
+    0.8
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "bag",
+    "pl": "bags",
+    "d": "12 oz"
+   },
+   "keep": "produce"
+  },
+  "Greek yogurt": {
+   "unit": "cup",
+   "cat": "Dairy & eggs",
+   "d": "plain 2%",
+   "n": [
+    160,
+    23,
+    9,
+    4.5,
+    0
+   ],
+   "buy": {
+    "pk": 4,
+    "u": "tub",
+    "pl": "tubs",
+    "d": "32 oz"
+   },
+   "keep": "dairy"
+  },
+  "Milk": {
+   "unit": "cup",
+   "cat": "Dairy & eggs",
+   "d": "2% or your choice",
+   "n": [
+    122,
+    8,
+    12,
+    4.8,
+    0
+   ],
+   "buy": {
+    "pk": 8,
+    "u": "half gallon",
+    "pl": "half gallons",
+    "d": ""
+   },
+   "keep": "dairy"
+  },
+  "Chocolate milk": {
+   "unit": "cup",
+   "cat": "Dairy & eggs",
+   "d": "low-fat",
+   "n": [
+    190,
+    8,
+    30,
+    2.5,
+    1
+   ],
+   "buy": {
+    "pk": 8,
+    "u": "half gallon",
+    "pl": "half gallons",
+    "d": ""
+   },
+   "keep": "dairy"
+  },
+  "Feta": {
+   "unit": "oz",
+   "cat": "Dairy & eggs",
+   "d": "crumbled",
+   "n": [
+    75,
+    4,
+    1,
+    6,
+    0
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "container",
+    "pl": "containers",
+    "d": "6 oz"
+   },
+   "keep": "dairy"
+  },
+  "Shredded cheese": {
+   "unit": "oz",
+   "cat": "Dairy & eggs",
+   "d": "cheddar, Jack or Mexican blend",
+   "n": [
+    110,
+    7,
+    0.5,
+    9,
+    0
+   ],
+   "buy": {
+    "pk": 8,
+    "u": "bag",
+    "pl": "bags",
+    "d": "8 oz"
+   },
+   "keep": "dairy"
+  },
+  "Parmesan": {
+   "unit": "oz",
+   "cat": "Dairy & eggs",
+   "d": "grated",
+   "n": [
+    110,
+    10,
+    1,
+    7,
+    0
+   ],
+   "buy": {
+    "pk": 5,
+    "u": "tub",
+    "pl": "tubs",
+    "d": "5 oz"
+   },
+   "keep": "dairy"
+  },
+  "Eggs": {
+   "unit": "each",
+   "cat": "Dairy & eggs",
+   "n": [
+    72,
+    6.3,
+    0.4,
+    4.8,
+    0
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "dozen",
+    "pl": "dozen",
+    "d": ""
+   },
+   "keep": "egg",
+   "pl": "Eggs"
+  },
+  "Jasmine rice (dry)": {
+   "unit": "cup",
+   "cat": "Bread & grains",
+   "n": [
+    675,
+    13,
+    148,
+    1,
+    2
+   ],
+   "buy": {
+    "pk": 11,
+    "u": "bag",
+    "pl": "bags",
+    "d": "5 lb ≈ 11 cups"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Rolled oats": {
+   "unit": "cup",
+   "cat": "Bread & grains",
+   "n": [
+    307,
+    11,
+    55,
+    5,
+    8
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "canister",
+    "pl": "canisters",
+    "d": "18 oz ≈ 6 cups"
+   },
+   "keep": "shelf"
+  },
+  "Quinoa (dry)": {
+   "unit": "cup",
+   "cat": "Bread & grains",
+   "n": [
+    626,
+    24,
+    109,
+    10,
+    12
+   ],
+   "buy": {
+    "pk": 2,
+    "u": "bag",
+    "pl": "bags",
+    "d": "12 oz ≈ 2 cups"
+   },
+   "keep": "shelf"
+  },
+  "Pasta (dry)": {
+   "unit": "oz",
+   "cat": "Bread & grains",
+   "d": "penne, rigatoni or spaghetti",
+   "n": [
+    105,
+    3.7,
+    21,
+    0.4,
+    0.9
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "box",
+    "pl": "boxes",
+    "d": "1 lb"
+   },
+   "keep": "shelf"
+  },
+  "Orzo (dry)": {
+   "unit": "oz",
+   "cat": "Bread & grains",
+   "n": [
+    105,
+    3.7,
+    21,
+    0.4,
+    0.9
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "box",
+    "pl": "boxes",
+    "d": "1 lb"
+   },
+   "keep": "shelf"
+  },
+  "Tortillas": {
+   "unit": "each",
+   "cat": "Bread & grains",
+   "d": "large 10-inch flour",
+   "n": [
+    210,
+    5,
+    35,
+    5,
+    2
+   ],
+   "buy": {
+    "pk": 8,
+    "u": "pack",
+    "pl": "packs",
+    "d": "8 count"
+   },
+   "keep": "bread",
+   "pl": "Tortillas"
+  },
+  "Pita": {
+   "unit": "each",
+   "cat": "Bread & grains",
+   "n": [
+    165,
+    5.5,
+    33,
+    0.7,
+    1.3
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "pack",
+    "pl": "packs",
+    "d": "6 count"
+   },
+   "keep": "bread",
+   "pl": "Pitas"
+  },
+  "Buns": {
+   "unit": "each",
+   "cat": "Bread & grains",
+   "d": "potato or brioche",
+   "n": [
+    200,
+    7,
+    37,
+    3,
+    1.5
+   ],
+   "buy": {
+    "pk": 8,
+    "u": "pack",
+    "pl": "packs",
+    "d": "8 count"
+   },
+   "keep": "bread",
+   "pl": "Buns"
+  },
+  "Bagels": {
+   "unit": "each",
+   "cat": "Bread & grains",
+   "n": [
+    280,
+    11,
+    55,
+    1.5,
+    2
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "pack",
+    "pl": "packs",
+    "d": "6 count"
+   },
+   "keep": "bread",
+   "pl": "Bagels"
+  },
+  "English muffins": {
+   "unit": "each",
+   "cat": "Bread & grains",
+   "n": [
+    130,
+    5,
+    26,
+    1,
+    1.5
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "pack",
+    "pl": "packs",
+    "d": "6 count"
+   },
+   "keep": "bread",
+   "pl": "English muffins"
+  },
+  "Sandwich bread": {
+   "unit": "slice",
+   "cat": "Bread & grains",
+   "d": "whole wheat",
+   "n": [
+    80,
+    4,
+    14,
+    1,
+    2
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "loaf",
+    "pl": "loafs",
+    "d": "about 20 slices"
+   },
+   "keep": "bread"
+  },
+  "Frozen corn": {
+   "unit": "oz",
+   "cat": "Frozen",
+   "n": [
+    25,
+    0.9,
+    5.5,
+    0.3,
+    0.6
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "bag",
+    "pl": "bags",
+    "d": "16 oz"
+   },
+   "keep": "frozen"
+  },
+  "Frozen edamame": {
+   "unit": "oz",
+   "cat": "Frozen",
+   "d": "shelled",
+   "n": [
+    34,
+    3.1,
+    2.5,
+    1.4,
+    1.4
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "bag",
+    "pl": "bags",
+    "d": "12 oz"
+   },
+   "keep": "frozen"
+  },
+  "Frozen blueberries": {
+   "unit": "oz",
+   "cat": "Frozen",
+   "n": [
+    14,
+    0.1,
+    3.5,
+    0,
+    0.7
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "bag",
+    "pl": "bags",
+    "d": "16 oz"
+   },
+   "conv": {
+    "cup": 5
+   },
+   "keep": "frozen"
+  },
+  "Frozen peas": {
+   "unit": "oz",
+   "cat": "Frozen",
+   "n": [
+    22,
+    1.5,
+    4,
+    0.1,
+    1.4
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "bag",
+    "pl": "bags",
+    "d": "16 oz"
+   },
+   "keep": "frozen"
+  },
+  "Frozen mixed vegetables": {
+   "unit": "oz",
+   "cat": "Frozen",
+   "d": "peas, carrots, corn",
+   "n": [
+    18,
+    0.8,
+    3.8,
+    0.1,
+    1.2
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "bag",
+    "pl": "bags",
+    "d": "12 oz"
+   },
+   "keep": "frozen"
+  },
+  "Shrimp": {
+   "unit": "lb",
+   "cat": "Frozen",
+   "d": "raw, peeled, deveined",
+   "n": [
+    386,
+    91,
+    0,
+    2,
+    0
+   ],
+   "buy": {
+    "pk": 1,
+    "u": "bag",
+    "pl": "bags",
+    "d": "1 lb"
+   },
+   "keep": "frozen"
+  },
+  "Black beans (canned)": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "n": [
+    25.7,
+    1.6,
+    4.7,
+    0.1,
+    1.7
+   ],
+   "buy": {
+    "pk": 15,
+    "u": "can",
+    "pl": "cans",
+    "d": "15 oz"
+   },
+   "conv": {
+    "can": 15
+   },
+   "keep": "can"
+  },
+  "Kidney beans (canned)": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "n": [
+    25.7,
+    1.6,
+    4.7,
+    0.1,
+    1.7
+   ],
+   "buy": {
+    "pk": 15,
+    "u": "can",
+    "pl": "cans",
+    "d": "15 oz"
+   },
+   "conv": {
+    "can": 15
+   },
+   "keep": "can"
+  },
+  "White beans (canned)": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "d": "cannellini or great northern",
+   "n": [
+    25.7,
+    1.6,
+    4.7,
+    0.1,
+    1.5
+   ],
+   "buy": {
+    "pk": 15,
+    "u": "can",
+    "pl": "cans",
+    "d": "15 oz"
+   },
+   "conv": {
+    "can": 15
+   },
+   "keep": "can"
+  },
+  "Chickpeas (canned)": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "n": [
+    28,
+    1.4,
+    4.4,
+    0.45,
+    1.2
+   ],
+   "buy": {
+    "pk": 15,
+    "u": "can",
+    "pl": "cans",
+    "d": "15 oz"
+   },
+   "conv": {
+    "can": 15
+   },
+   "keep": "can"
+  },
+  "Canned salmon": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "d": "boneless, skinless",
+   "n": [
+    39,
+    5.6,
+    0,
+    1.7,
+    0
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "can",
+    "pl": "cans",
+    "d": "6 oz"
+   },
+   "conv": {
+    "can": 6
+   },
+   "keep": "can"
+  },
+  "Crushed tomatoes": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "n": [
+    9,
+    0.45,
+    2,
+    0.1,
+    0.5
+   ],
+   "buy": {
+    "pk": 28,
+    "u": "can",
+    "pl": "cans",
+    "d": "28 oz"
+   },
+   "conv": {
+    "can": 28
+   },
+   "keep": "can-acid"
+  },
+  "Diced tomatoes": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "n": [
+    6,
+    0.3,
+    1.3,
+    0,
+    0.4
+   ],
+   "buy": {
+    "pk": 14.5,
+    "u": "can",
+    "pl": "cans",
+    "d": "14.5 oz"
+   },
+   "conv": {
+    "can": 14.5
+   },
+   "keep": "can-acid"
+  },
+  "Tomato paste": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "n": [
+    23,
+    1.2,
+    5,
+    0.1,
+    1.2
+   ],
+   "buy": {
+    "pk": 6,
+    "u": "can",
+    "pl": "cans",
+    "d": "6 oz"
+   },
+   "conv": {
+    "tbsp": 0.55
+   },
+   "keep": "can-acid"
+  },
+  "Light coconut milk": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "d": "1 can = 13.5 fl oz",
+   "n": [
+    22,
+    0.2,
+    0.6,
+    1.9,
+    0
+   ],
+   "buy": {
+    "pk": 13.5,
+    "u": "can",
+    "pl": "cans",
+    "d": "13.5 oz"
+   },
+   "conv": {
+    "can": 13.5,
+    "cup": 8
+   },
+   "keep": "can"
+  },
+  "Salsa": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "d": "medium",
+   "n": [
+    8,
+    0.4,
+    1.8,
+    0,
+    0.4
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "jar",
+    "pl": "jars",
+    "d": "16 oz"
+   },
+   "conv": {
+    "cup": 8.5
+   },
+   "keep": "fridge-condiment"
+  },
+  "Chipotles in adobo": {
+   "unit": "oz",
+   "cat": "Cans & jars",
+   "n": [
+    20,
+    0.5,
+    3,
+    1,
+    1
+   ],
+   "buy": {
+    "pk": 7,
+    "u": "can",
+    "pl": "cans",
+    "d": "7 oz"
+   },
+   "conv": {
+    "tbsp": 0.5,
+    "pepper": 0.4
+   },
+   "keep": "can"
+  },
+  "Chicken broth": {
+   "unit": "cup",
+   "cat": "Cans & jars",
+   "d": "low-sodium",
+   "n": [
+    15,
+    2,
+    1,
+    0.5,
+    0
+   ],
+   "buy": {
+    "pk": 4,
+    "u": "carton",
+    "pl": "cartons",
+    "d": "32 oz"
+   },
+   "keep": "can"
+  },
+  "Japanese curry roux": {
+   "unit": "block",
+   "cat": "Cans & jars",
+   "d": "Golden Curry or Vermont; medium-hot",
+   "n": [
+    540,
+    6,
+    48,
+    36,
+    2
+   ],
+   "buy": {
+    "pk": 2,
+    "u": "box",
+    "pl": "boxes",
+    "d": "about 7.8 oz, 2 blocks"
+   },
+   "keep": "shelf"
+  },
+  "Pesto": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    80,
+    1.5,
+    1,
+    8,
+    0.3
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "jar",
+    "pl": "jars",
+    "d": "6–7 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "Peanut butter": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    95,
+    3.5,
+    3.5,
+    8,
+    1
+   ],
+   "buy": {
+    "pk": 28,
+    "u": "jar",
+    "pl": "jars",
+    "d": "16 oz"
+   },
+   "keep": "shelf"
+  },
+  "Gochujang": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    40,
+    1,
+    8,
+    0.3,
+    0.5
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "tub",
+    "pl": "tubs",
+    "d": "8.8 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "Red curry paste": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "d": "Maesri is hotter than Thai Kitchen",
+   "n": [
+    15,
+    0.3,
+    2,
+    0.5,
+    0.5
+   ],
+   "buy": {
+    "pk": 7,
+    "u": "jar",
+    "pl": "jars",
+    "d": "4 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "Jerk paste": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "d": "Walkerswood or similar",
+   "n": [
+    20,
+    0.3,
+    3,
+    0.8,
+    0.3
+   ],
+   "buy": {
+    "pk": 18,
+    "u": "jar",
+    "pl": "jars",
+    "d": "10 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "Fish sauce": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    6,
+    1,
+    0.7,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 13,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "200 ml"
+   },
+   "keep": "shelf"
+  },
+  "Oyster sauce": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    9,
+    0.2,
+    2,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "9 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "Dijon mustard": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    15,
+    1,
+    1,
+    1,
+    0
+   ],
+   "buy": {
+    "pk": 15,
+    "u": "jar",
+    "pl": "jars",
+    "d": "8 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "BBQ sauce": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    30,
+    0,
+    7,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 30,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "18 oz"
+   },
+   "keep": "fridge-condiment"
+  },
+  "Honey": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    64,
+    0,
+    17,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "12 oz"
+   },
+   "keep": "shelf"
+  },
+  "Sriracha": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "n": [
+    15,
+    0.3,
+    3,
+    0.3,
+    0
+   ],
+   "buy": {
+    "pk": 16,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "9 oz"
+   },
+   "keep": "shelf"
+  },
+  "Chili crisp": {
+   "unit": "tbsp",
+   "cat": "Cans & jars",
+   "d": "optional heat at the table",
+   "n": [
+    90,
+    1,
+    2,
+    9,
+    0.5
+   ],
+   "buy": {
+    "pk": 12,
+    "u": "jar",
+    "pl": "jars",
+    "d": "6 oz"
+   },
+   "keep": "shelf"
+  },
+  "Nori": {
+   "unit": "sheet",
+   "cat": "Cans & jars",
+   "d": "snack or full sheets",
+   "n": [
+    10,
+    1,
+    1,
+    0,
+    0.5
+   ],
+   "buy": {
+    "pk": 10,
+    "u": "pack",
+    "pl": "packs",
+    "d": "10 sheets"
+   },
+   "keep": "shelf"
+  },
+  "Olive oil": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    120,
+    0,
+    0,
+    13.5,
+    0
+   ],
+   "buy": {
+    "pk": 34,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "17 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Neutral oil": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "d": "canola or avocado (high-heat)",
+   "n": [
+    120,
+    0,
+    0,
+    13.5,
+    0
+   ],
+   "buy": {
+    "pk": 48,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "24 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Toasted sesame oil": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    120,
+    0,
+    0,
+    13.5,
+    0
+   ],
+   "buy": {
+    "pk": 10,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "5 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Low-sodium soy sauce": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    9,
+    1,
+    1,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "10 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Rice vinegar": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 24,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "12 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Red wine vinegar": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 32,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "16 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "White vinegar": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "d": "distilled, or Filipino cane vinegar",
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 32,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "16 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Mirin": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    40,
+    0,
+    7,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "bottle",
+    "pl": "bottles",
+    "d": "10 oz"
+   },
+   "keep": "shelf"
+  },
+  "Brown sugar": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    50,
+    0,
+    13,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 36,
+    "u": "bag",
+    "pl": "bags",
+    "d": "1 lb"
+   },
+   "conv": {
+    "tsp": 0.3333333333333333
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Sesame seeds": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    52,
+    1.6,
+    2,
+    4.5,
+    1
+   ],
+   "buy": {
+    "pk": 8,
+    "u": "jar",
+    "pl": "jars",
+    "d": "2.5 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Chia seeds": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    58,
+    2,
+    5,
+    3.7,
+    4.1
+   ],
+   "buy": {
+    "pk": 28,
+    "u": "bag",
+    "pl": "bags",
+    "d": "12 oz"
+   },
+   "keep": "shelf"
+  },
+  "Pumpkin seeds": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    45,
+    2.4,
+    1,
+    3.9,
+    0.5
+   ],
+   "buy": {
+    "pk": 28,
+    "u": "bag",
+    "pl": "bags",
+    "d": "8 oz"
+   },
+   "keep": "shelf"
+  },
+  "Mini chocolate chips": {
+   "unit": "oz",
+   "cat": "Pantry & spices",
+   "n": [
+    135,
+    1.5,
+    18,
+    8,
+    1.5
+   ],
+   "buy": {
+    "pk": 10,
+    "u": "bag",
+    "pl": "bags",
+    "d": "10 oz"
+   },
+   "conv": {
+    "cup": 6
+   },
+   "keep": "shelf"
+  },
+  "Cornstarch": {
+   "unit": "tbsp",
+   "cat": "Pantry & spices",
+   "n": [
+    30,
+    0,
+    7,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 56,
+    "u": "box",
+    "pl": "boxes",
+    "d": "16 oz"
+   },
+   "conv": {
+    "tsp": 0.3333333333333333
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Baking powder": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 48,
+    "u": "can",
+    "pl": "cans",
+    "d": "8 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Red lentils (dry)": {
+   "unit": "cup",
+   "cat": "Pantry & spices",
+   "n": [
+    690,
+    46,
+    120,
+    4,
+    21
+   ],
+   "buy": {
+    "pk": 2.25,
+    "u": "bag",
+    "pl": "bags",
+    "d": "1 lb"
+   },
+   "keep": "shelf"
+  },
+  "Kosher salt": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 200,
+    "u": "box",
+    "pl": "boxes",
+    "d": "3 lb"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Black pepper": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Cumin": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Dried oregano": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Ancho chile powder": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Chili powder": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Garlic powder": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Onion powder": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Smoked paprika": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Ground coriander": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Turmeric": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Curry powder": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Garam masala": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Cinnamon": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Dried thyme": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Red pepper flakes": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Ground allspice": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Cayenne": {
+   "unit": "tsp",
+   "cat": "Pantry & spices",
+   "n": [
+    6,
+    0.2,
+    1,
+    0.2,
+    0.5
+   ],
+   "buy": {
+    "pk": 20,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 2 oz"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Bay leaves": {
+   "unit": "leaf",
+   "cat": "Pantry & spices",
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 30,
+    "u": "jar",
+    "pl": "jars",
+    "d": "about 30 leaves"
+   },
+   "keep": "shelf",
+   "staple": true
+  },
+  "Creatine monohydrate": {
+   "unit": "g",
+   "cat": "Supplements",
+   "d": "single-ingredient, NSF Certified for Sport",
+   "n": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "buy": {
+    "pk": 300,
+    "u": "tub",
+    "pl": "tubs",
+    "d": "300 g ≈ 100 servings"
+   },
+   "keep": "shelf",
+   "staple": true
+  }
+ },
+ "recipes": [
+  {
+   "id": "r1",
+   "name": "Chipotle chicken taco bowls",
+   "fmt": "Rice bowl",
+   "protein": "Chicken",
+   "cuisine": "Mexican",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 45,
+    "t": 55
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Chipotle marinade",
+     "lines": [
+      "2.25 lb Chicken thighs",
+      "3 tbsp Chipotles in adobo | adobo sauce",
+      "2 pepper Chipotles in adobo | minced",
+      "1.5 tbsp Ancho chile powder",
+      "2 tsp Cumin",
+      "2 tsp Dried oregano",
+      "5 clove Garlic | minced",
+      "1.5 tbsp Red wine vinegar",
+      "1.5 tbsp Olive oil",
+      "1.5 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Chipotle crema",
+     "lines": [
+      "1 cup Greek yogurt",
+      "2 tbsp Chipotles in adobo | adobo sauce",
+      "1 each Lime | juiced",
+      "0.5 tsp Garlic powder",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Beans and charred corn",
+     "lines": [
+      "2 can Black beans (canned) | drained and rinsed",
+      "1 tsp Cumin",
+      "0.5 tsp Chili powder",
+      "0.25 tsp Kosher salt",
+      "0.5 each Lime | juiced",
+      "16 oz Frozen corn",
+      "1 tsp Neutral oil"
+     ]
+    },
+    {
+     "name": "Cilantro-lime rice",
+     "lines": [
+      "2.5 cup Jasmine rice (dry)",
+      "2 each Lime | zest of 1, juice of 2",
+      "0.5 cup Cilantro",
+      "0.75 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Add after reheating",
+     "lines": [
+      "2 each Avocado",
+      "5 oz Shredded cheese | Monterey Jack or cotija",
+      "0.25 cup Cilantro"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 10,
+     "t": "Mix every marinade ingredient in a bowl or zip bag, add the chicken and coat well. Refrigerate overnight (4–24 hours)."
+    },
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Cook the rice. Fluff, then stir in lime zest, lime juice, cilantro and salt."
+    },
+    {
+     "k": "cold",
+     "m": 5,
+     "t": "Crema: whisk the yogurt, adobo sauce, lime juice, garlic powder and salt with 1–2 tbsp water until spoonable. Refrigerate in small containers."
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Beans: warm the drained beans with cumin, chili powder and salt; finish with lime juice. Corn: heat the oil in a very hot skillet and char the corn 5–6 minutes without stirring too often."
+    },
+    {
+     "k": "stove",
+     "m": 20,
+     "t": "Cook the chicken in 2 batches over medium-high heat, 5–7 minutes per side, until browned and 165°F inside. Rest 5–10 minutes, then chop."
+    },
+    {
+     "k": "pack",
+     "m": 10,
+     "t": "Divide rice, chicken, beans and corn into containers. Keep crema, avocado, cheese and cilantro separate and add after reheating; slice avocado just before eating."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": true,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered 2–3 minutes, stirring once, until steaming hot (165°F). Top with cold crema, avocado and cheese.",
+   "chg": "Original Google Doc recipe. Changes: rice raised from 1¾ to 2½ cups dry for 5 bowls (adjustable with the carb portion control); crema and bean seasonings listed in full.",
+   "src": "Original family recipe (Google Doc)"
+  },
+  {
+   "id": "r2",
+   "name": "Korean bulgogi beef bowls",
+   "fmt": "Rice bowl",
+   "protein": "Beef",
+   "cuisine": "Korean",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 40,
+    "t": 45
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Bulgogi sauce",
+     "lines": [
+      "1 each Apple | grated",
+      "0.5 each Yellow onion | grated",
+      "5 clove Garlic | grated",
+      "1.5 tbsp Fresh ginger",
+      "6.33 tbsp Low-sodium soy sauce",
+      "2 tbsp Mirin",
+      "2 tbsp Brown sugar",
+      "1.5 tbsp Gochujang",
+      "1.5 tbsp Toasted sesame oil",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Beef",
+     "lines": [
+      "2.5 lb Ground beef"
+     ]
+    },
+    {
+     "name": "Quick-pickled cucumber",
+     "lines": [
+      "1 each English cucumber | thinly sliced",
+      "4 tbsp Rice vinegar",
+      "1 tbsp Brown sugar",
+      "0.75 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Vegetables",
+     "lines": [
+      "10 oz Spinach",
+      "12 oz Frozen edamame",
+      "2 each Carrot | shredded"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2.5 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Garnish",
+     "lines": [
+      "0.25 cup Green onions",
+      "1 tbsp Sesame seeds"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "cold",
+     "m": 10,
+     "t": "Pickles: toss the cucumber with rice vinegar, sugar and salt. Refrigerate at least 20 minutes."
+    },
+    {
+     "k": "cold",
+     "m": 10,
+     "t": "Sauce: grate the apple, onion, garlic and ginger and stir with the soy sauce, mirin, brown sugar, gochujang, sesame oil and pepper."
+    },
+    {
+     "k": "stove",
+     "m": 15,
+     "t": "Brown the beef in 2 batches in a very hot skillet until no pink remains (160°F). Drain excess fat, combine, add the sauce and cook on high until glossy and reduced, 4–6 minutes."
+    },
+    {
+     "k": "stove",
+     "m": 8,
+     "t": "Wilt the spinach in a dry pan 1–2 minutes; cook the edamame per package; shred the carrots."
+    },
+    {
+     "k": "pack",
+     "m": 10,
+     "t": "Divide rice, beef, spinach, edamame and carrot. Keep pickles, green onion and sesame seeds separate for after reheating."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": true,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered until steaming. Add cold pickles and garnish after heating. Optional: kimchi on the side.",
+   "chg": "Original Google Doc recipe. Changes: rice raised from 1¾ to 2½ cups dry for 5 bowls.",
+   "src": "Original family recipe (Google Doc)"
+  },
+  {
+   "id": "r3",
+   "name": "Greek chicken tzatziki bowls",
+   "fmt": "Rice bowl",
+   "protein": "Chicken",
+   "cuisine": "Greek",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 50,
+    "t": 60
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Greek marinade",
+     "lines": [
+      "2.25 lb Chicken thighs",
+      "0.33 cup Greek yogurt",
+      "5 clove Garlic | minced",
+      "3.5 tbsp Lemon | juice",
+      "1.5 tbsp Red wine vinegar",
+      "1.5 tbsp Olive oil",
+      "1.5 tbsp Dried oregano",
+      "1.25 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Tzatziki",
+     "lines": [
+      "1 each English cucumber | grated and squeezed dry",
+      "1.5 cup Greek yogurt",
+      "2 clove Garlic | grated",
+      "2 tbsp Lemon | juice",
+      "1 tbsp Olive oil",
+      "0.19 cup Dill",
+      "0.06 cup Mint",
+      "0.5 tsp Kosher salt",
+      "0.25 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Greek salad",
+     "lines": [
+      "1 each English cucumber | diced",
+      "20 oz Cherry tomatoes | halved",
+      "0.5 each Red onion | thinly sliced",
+      "0.25 cup Parsley",
+      "6 oz Feta",
+      "1 can Chickpeas (canned) | drained; added for fiber and carbs"
+     ]
+    },
+    {
+     "name": "Salad dressing (add when serving)",
+     "lines": [
+      "1 tbsp Red wine vinegar",
+      "1 each Lemon | juiced",
+      "1 tbsp Olive oil",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Lemon-herb rice",
+     "lines": [
+      "2.5 cup Jasmine rice (dry)",
+      "1 each Lemon | zest and juice",
+      "0.5 cup Parsley",
+      "1 tbsp Olive oil",
+      "0.75 tsp Kosher salt"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 10,
+     "t": "Mix every marinade ingredient, coat the chicken and refrigerate overnight (4–24 hours)."
+    },
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Cook the rice. Fluff with lemon zest and juice, parsley, olive oil and salt."
+    },
+    {
+     "k": "cold",
+     "m": 12,
+     "t": "Tzatziki: grate the cucumber, squeeze it very dry in a towel, then mix with the yogurt, garlic, lemon juice, olive oil, dill, mint, salt and pepper."
+    },
+    {
+     "k": "cold",
+     "m": 10,
+     "t": "Salad: combine cucumber, tomatoes, red onion, parsley, chickpeas and feta. Keep the dressing separate until serving."
+    },
+    {
+     "k": "stove",
+     "m": 20,
+     "t": "Cook the chicken in 2 batches over medium-high heat until browned and 165°F inside, 5–7 minutes per side. Rest 5–10 minutes and slice."
+    },
+    {
+     "k": "pack",
+     "m": 10,
+     "t": "Divide rice and chicken. Pack salad and tzatziki separately; make only 3–4 days of salad and tzatziki at once and mix a fresh half batch midweek if needed."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Chicken + rice: fridge 3–4 days, freezer 2–3 months. Salad and tzatziki: fridge only, 3–4 days.",
+   "reheat": "Reheat chicken and rice until steaming; add cold salad, dressing and tzatziki after.",
+   "chg": "Original Google Doc recipe. Changes: rice raised from 1¾ to 2½ cups dry; one can of chickpeas added to the salad (fiber was only ~3 g per bowl). Leave the chickpeas out for the original.",
+   "src": "Original family recipe (Google Doc)"
+  },
+  {
+   "id": "r9",
+   "name": "Gochujang chicken and broccoli",
+   "fmt": "Rice bowl",
+   "protein": "Chicken",
+   "cuisine": "Korean",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 40
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Gochujang glaze",
+     "lines": [
+      "3 tbsp Gochujang",
+      "2 tbsp Low-sodium soy sauce",
+      "1.5 tbsp Honey",
+      "1 tbsp Fresh ginger",
+      "4 clove Garlic | grated",
+      "1 tbsp Toasted sesame oil",
+      "1 tbsp Rice vinegar"
+     ]
+    },
+    {
+     "name": "Sheet pan",
+     "lines": [
+      "2 lb Chicken thighs | cut into 1½-inch pieces",
+      "24 oz Broccoli",
+      "1 tbsp Neutral oil",
+      "0.5 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Garnish",
+     "lines": [
+      "0.25 cup Green onions",
+      "1 tbsp Sesame seeds"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "cold",
+     "m": 5,
+     "t": "Whisk the glaze ingredients. Toss the chicken with half of it."
+    },
+    {
+     "k": "oven",
+     "m": 25,
+     "t": "Spread chicken on one sheet pan and broccoli (tossed with oil and salt) on another. Roast at 425°F: broccoli 15–18 minutes, chicken 20–25 minutes until 165°F. Toss chicken with the remaining glaze for the last 5 minutes.",
+     "o": 425
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Divide rice, chicken and broccoli. Pack green onion and sesame seeds separately."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": true,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered until steaming; broccoli softens slightly after freezing.",
+   "chg": "Gochujang raised from 2 to 3 tbsp for medium heat; chicken 1.8 → 2 lb; switched to one sheet-pan method.",
+   "src": "Adapted from Budget Bytes-style gochujang chicken"
+  },
+  {
+   "id": "r10",
+   "name": "Teriyaki salmon bowls",
+   "fmt": "Rice bowl",
+   "protein": "Fish",
+   "cuisine": "Japanese",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 30
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Teriyaki glaze",
+     "lines": [
+      "3 tbsp Low-sodium soy sauce",
+      "2 tbsp Mirin",
+      "1 tbsp Honey",
+      "2 clove Garlic | grated",
+      "1 tbsp Fresh ginger",
+      "1 tsp Cornstarch | mixed with 2 tbsp water"
+     ]
+    },
+    {
+     "name": "Salmon and vegetables",
+     "lines": [
+      "1.5 lb Salmon",
+      "16 oz Broccoli",
+      "8 oz Frozen edamame",
+      "1 tsp Neutral oil",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Garnish",
+     "lines": [
+      "1 tbsp Sesame seeds",
+      "0.25 cup Green onions"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "stove",
+     "m": 5,
+     "t": "Simmer the soy sauce, mirin, honey, garlic and ginger 2 minutes; stir in the cornstarch slurry and simmer until glossy."
+    },
+    {
+     "k": "oven",
+     "m": 15,
+     "t": "Place salmon on a lined sheet pan with the broccoli (tossed with oil and salt) around it. Roast at 400°F 12–15 minutes until the salmon reaches 145°F; brush with glaze for the last 3 minutes.",
+     "o": 400
+    },
+    {
+     "k": "stove",
+     "m": 5,
+     "t": "Cook the edamame per package."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion rice, salmon, broccoli and edamame. Eat within 3 days — good cold, or warmed gently."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": true,
+   "keep": "Fridge, eat within 3 days. Freezing works but dries the fish.",
+   "reheat": "Eat cold, or microwave at 50% power just until warm. Full reheating to 165°F is safe but overcooks the fish.",
+   "chg": "Reclassified as early-week; reheating guidance changed so the fish isn't overcooked.",
+   "src": "Adapted from Budget Bytes-style teriyaki salmon"
+  },
+  {
+   "id": "r11",
+   "name": "Japanese chicken curry",
+   "fmt": "Curry",
+   "protein": "Chicken",
+   "cuisine": "Japanese",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 25,
+    "t": 45
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Curry",
+     "lines": [
+      "2 lb Chicken thighs | bite-size pieces",
+      "2 each Yellow onion | chopped",
+      "3 each Carrot | chunks",
+      "1 lb Potatoes | ¾-inch chunks",
+      "1 each Apple | grated",
+      "3 clove Garlic | grated",
+      "1 tbsp Fresh ginger",
+      "1 tbsp Neutral oil",
+      "4 cup Chicken broth | or water",
+      "1 block Japanese curry roux",
+      "1 tbsp Low-sodium soy sauce",
+      "1 tbsp Honey"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2.5 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Heat the oil in a large pot. Brown the chicken lightly, add onion and cook 5 minutes until soft; stir in garlic and ginger."
+    },
+    {
+     "k": "simmer",
+     "m": 20,
+     "t": "Add carrots, potatoes, grated apple and broth. Simmer covered 15–20 minutes until the vegetables are tender and chicken is 165°F."
+    },
+    {
+     "k": "stove",
+     "m": 5,
+     "t": "Turn off the heat, break the roux block into pieces and stir until dissolved. Simmer 5 minutes more, stirring, until thick. Season with soy sauce and honey."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion curry and rice. For portions you'll freeze, cut potatoes small — frozen potato turns slightly grainy."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered, stirring once; add a splash of water if thick.",
+   "chg": "Replaced curry powder + cornstarch with a store-bought curry roux block — more authentic flavor and fewer steps. Just One Cookbook notes potatoes change texture when frozen.",
+   "src": "Method informed by Just One Cookbook and Christie at Home"
+  },
+  {
+   "id": "r12",
+   "name": "Thai red curry chicken",
+   "fmt": "Curry",
+   "protein": "Chicken",
+   "cuisine": "Thai",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 35
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Curry",
+     "lines": [
+      "2 lb Chicken thighs | thin slices",
+      "4 tbsp Red curry paste",
+      "1 can Light coconut milk",
+      "0.5 cup Chicken broth",
+      "2 each Bell pepper | sliced",
+      "12 oz Green beans | cut in 2-inch pieces",
+      "3 clove Garlic | minced",
+      "1 tbsp Fresh ginger",
+      "1 tbsp Neutral oil",
+      "1.5 tbsp Fish sauce",
+      "2 tsp Brown sugar",
+      "1 each Lime | juiced"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Add after reheating",
+     "lines": [
+      "0.5 cup Basil"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "stove",
+     "m": 5,
+     "t": "Fry the curry paste, garlic and ginger in the oil 1–2 minutes until fragrant."
+    },
+    {
+     "k": "simmer",
+     "m": 15,
+     "t": "Add the coconut milk and broth, then the chicken and green beans. Simmer 8–10 minutes; add peppers for the last 3 minutes. Chicken should reach 165°F."
+    },
+    {
+     "k": "stove",
+     "m": 2,
+     "t": "Season with fish sauce, brown sugar and lime juice. Taste: more paste for more heat."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion curry and rice. Add basil fresh after reheating."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered, stirring once.",
+   "chg": "Added fish sauce and brown sugar (soy sauce removed), more curry paste for medium heat, broth for a fuller sauce. Check curry paste labels for shellfish if relevant.",
+   "src": "Adapted from Budget Bytes-style red curry"
+  },
+  {
+   "id": "r13",
+   "name": "Thai basil turkey (pad kra pao style)",
+   "fmt": "Rice bowl",
+   "protein": "Turkey",
+   "cuisine": "Thai",
+   "store": "C",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 25
+   },
+   "heat": 3,
+   "comps": [
+    {
+     "name": "Stir-fry sauce",
+     "lines": [
+      "3 tbsp Oyster sauce",
+      "2 tbsp Fish sauce",
+      "1 tbsp Low-sodium soy sauce",
+      "2 tsp Brown sugar"
+     ]
+    },
+    {
+     "name": "Stir-fry",
+     "lines": [
+      "2 lb Ground turkey",
+      "6 clove Garlic | minced",
+      "2 each Jalapeño | sliced (or 4 Thai chiles)",
+      "0.5 each Yellow onion | sliced",
+      "8 oz Green beans | cut small",
+      "2 tbsp Neutral oil",
+      "1.5 cup Basil"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Optional fried eggs",
+     "lines": [
+      "4 each Eggs"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 5,
+     "t": "Mix the sauce with 3 tbsp water."
+    },
+    {
+     "k": "fresh",
+     "m": 12,
+     "t": "Heat the oil in a large skillet over high heat. Fry garlic, chiles and onion 1 minute, add the turkey and cook, breaking it up, until browned and 165°F. Add the green beans for 3 minutes."
+    },
+    {
+     "k": "fresh",
+     "m": 3,
+     "t": "Add the sauce and toss until glossy. Off the heat, fold in the basil until just wilted."
+    },
+    {
+     "k": "fresh",
+     "m": 5,
+     "t": "Serve over rice — cook it first (about 25 minutes) or use rice cooked on prep day — with a crispy fried egg if you like."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Best fresh. Leftovers: fridge 3–4 days (basil darkens).",
+   "reheat": "Microwave until steaming; add fresh basil if you have it.",
+   "chg": "Rebuilt around the traditional oyster sauce + fish sauce seasoning (honey and rice vinegar removed). Italian basil works if Thai or holy basil isn't available.",
+   "src": "Seasoning ratios informed by Hot Thai Kitchen and Chili Pepper Madness"
+  },
+  {
+   "id": "r14",
+   "name": "Vietnamese lemongrass chicken bowls",
+   "fmt": "Rice bowl",
+   "protein": "Chicken",
+   "cuisine": "Vietnamese",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 40
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Lemongrass marinade",
+     "lines": [
+      "2 lb Chicken thighs",
+      "3 tbsp Lemongrass paste",
+      "3 tbsp Fish sauce",
+      "1.5 tbsp Low-sodium soy sauce",
+      "3 tbsp Brown sugar",
+      "4 clove Garlic | minced",
+      "1 tbsp Lime | juice",
+      "1 tbsp Neutral oil",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Nuoc cham dressing",
+     "lines": [
+      "3 tbsp Fish sauce",
+      "3 tbsp Lime | juice",
+      "2 tbsp Brown sugar",
+      "1 clove Garlic | minced",
+      "0.5 each Jalapeño | minced"
+     ]
+    },
+    {
+     "name": "Quick pickles and fresh vegetables",
+     "lines": [
+      "2 each Carrot | matchsticks",
+      "3 tbsp Rice vinegar",
+      "1 tsp Brown sugar",
+      "1 each English cucumber | sliced",
+      "0.5 cup Cilantro"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 10,
+     "t": "Mix the marinade, coat the chicken and refrigerate 2–24 hours."
+    },
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "cold",
+     "m": 8,
+     "t": "Nuoc cham: stir fish sauce, lime juice, sugar and garlic with 6 tbsp warm water until dissolved; add jalapeño. Pickles: toss carrots with vinegar and sugar."
+    },
+    {
+     "k": "oven",
+     "m": 20,
+     "t": "Roast the chicken on a lined sheet pan at 425°F 18–22 minutes until caramelized and 165°F. (Or pan-sear in batches.)",
+     "o": 425
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Slice chicken and portion with rice. Pack cucumber, pickles, cilantro and nuoc cham separately."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months (raw marinated chicken also freezes well)",
+   "reheat": "Reheat chicken and rice; add cold vegetables and dressing.",
+   "chg": "Rebuilt: the old version had neither lemongrass nor fish sauce. RecipeTin Eats calls those two the key ingredients that shouldn't be skipped.",
+   "src": "Marinade proportions informed by RecipeTin Eats and James Beard Foundation recipes"
+  },
+  {
+   "id": "r15",
+   "name": "Chicken adobo",
+   "fmt": "Rice bowl",
+   "protein": "Chicken",
+   "cuisine": "Filipino",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 15,
+    "t": 50
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Adobo",
+     "lines": [
+      "2.5 lb Chicken thighs",
+      "8 tbsp Low-sodium soy sauce",
+      "5 tbsp White vinegar",
+      "10 clove Garlic | smashed",
+      "3 leaf Bay leaves",
+      "1 tsp Black pepper | coarsely ground",
+      "1 tbsp Brown sugar",
+      "1 tbsp Neutral oil"
+     ]
+    },
+    {
+     "name": "Green beans",
+     "lines": [
+      "16 oz Green beans",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2.5 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Brown the chicken in the oil in batches, skin-side or smooth-side down, 3–4 minutes."
+    },
+    {
+     "k": "simmer",
+     "m": 30,
+     "t": "Add garlic, soy sauce, vinegar, ½ cup water, bay leaves, pepper and sugar. Don't stir for the first few minutes after adding the vinegar. Simmer covered 20 minutes, then uncovered 10 minutes until the sauce reduces and chicken is tender (165°F+)."
+    },
+    {
+     "k": "stove",
+     "m": 6,
+     "t": "Steam or boil the green beans 4–5 minutes; season with salt."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Remove bay leaves. Portion chicken with plenty of sauce over the rice, green beans alongside."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": true,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered until steaming. Adobo tastes even better on day 2.",
+   "chg": "Switched rice vinegar to white or cane vinegar, added bay leaves, more garlic and sauce. Coconut rice turns it into an adobo-sa-gata-style bowl.",
+   "src": "Classic Filipino method"
+  },
+  {
+   "id": "r16",
+   "name": "Chicken tikka masala",
+   "fmt": "Curry",
+   "protein": "Chicken",
+   "cuisine": "Indian",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 35,
+    "t": 55
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Yogurt marinade",
+     "lines": [
+      "2 lb Chicken breast | 1½-inch pieces",
+      "0.5 cup Greek yogurt",
+      "4 clove Garlic | grated",
+      "1 tbsp Fresh ginger",
+      "1 tsp Garam masala",
+      "1 tsp Cumin",
+      "1 tsp Smoked paprika",
+      "1 tsp Kosher salt",
+      "1.5 tbsp Lemon | juice"
+     ]
+    },
+    {
+     "name": "Masala sauce",
+     "lines": [
+      "2 tbsp Neutral oil",
+      "1 each Yellow onion | finely chopped",
+      "4 clove Garlic | grated",
+      "1 tbsp Fresh ginger",
+      "2 tbsp Tomato paste",
+      "2 tsp Garam masala",
+      "1 tsp Cumin",
+      "1 tsp Turmeric",
+      "1 tsp Smoked paprika",
+      "0.5 tsp Cayenne",
+      "1 can Crushed tomatoes",
+      "1 can Light coconut milk",
+      "1 tsp Brown sugar",
+      "1 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2.5 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Garnish",
+     "lines": [
+      "0.25 cup Cilantro"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 10,
+     "t": "Mix the marinade, coat the chicken and refrigerate 2–24 hours."
+    },
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "oven",
+     "m": 12,
+     "t": "Spread chicken on a foil-lined sheet pan and broil (or roast at 450°F) 10–12 minutes until charred at the edges. It finishes cooking in the sauce.",
+     "o": 450
+    },
+    {
+     "k": "simmer",
+     "m": 25,
+     "t": "Cook onion in oil 8 minutes until golden; add garlic, ginger, tomato paste and spices for 1 minute. Add crushed tomatoes and simmer 10 minutes. Stir in coconut milk, sugar, salt and the chicken; simmer 5–8 minutes until chicken is 165°F."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion with rice. Add cilantro after reheating."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered, stirring once.",
+   "chg": "Now uses a full can of light coconut milk (no half-can leftover); cayenne added for medium heat; marinade and sauce spices listed separately.",
+   "src": "Adapted from RecipeTin Eats-style tikka masala"
+  },
+  {
+   "id": "r17",
+   "name": "Chickpea and tofu coconut curry",
+   "fmt": "Curry",
+   "protein": "Tofu & legumes",
+   "cuisine": "Indian-inspired",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 40
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Crispy tofu",
+     "lines": [
+      "2 block Extra-firm tofu | pressed, cubed",
+      "1 tbsp Cornstarch",
+      "1 tbsp Neutral oil",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Curry",
+     "lines": [
+      "1 each Yellow onion | chopped",
+      "4 clove Garlic | minced",
+      "1 tbsp Fresh ginger",
+      "1 tbsp Neutral oil",
+      "3 tsp Curry powder",
+      "1 tsp Garam masala",
+      "1 can Diced tomatoes",
+      "1 can Light coconut milk",
+      "1 can Chickpeas (canned) | drained",
+      "5 oz Spinach",
+      "1 tsp Kosher salt",
+      "1 each Lime | juiced"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Garnish",
+     "lines": [
+      "0.25 cup Cilantro"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "oven",
+     "m": 25,
+     "t": "Toss tofu cubes with cornstarch, oil and salt; roast at 425°F 22–25 minutes, flipping once, until golden.",
+     "o": 425
+    },
+    {
+     "k": "simmer",
+     "m": 20,
+     "t": "Cook onion in oil 6 minutes, add garlic, ginger and spices for 1 minute. Add tomatoes, coconut milk and chickpeas; simmer 10 minutes. Stir in spinach, tofu and lime juice."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion with rice; add cilantro after reheating."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months (tofu turns chewier after freezing — many people prefer it)",
+   "reheat": "Microwave covered, stirring once.",
+   "chg": "Crushed tomatoes swapped for one can of diced (no half-can leftover); tofu roasted for texture.",
+   "src": "Adapted from Budget Bytes-style chickpea curry"
+  },
+  {
+   "id": "r18",
+   "name": "Red lentil dal",
+   "fmt": "Curry",
+   "protein": "Tofu & legumes",
+   "cuisine": "Indian",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 40
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Dal",
+     "lines": [
+      "2 cup Red lentils (dry) | rinsed",
+      "1 can Diced tomatoes",
+      "1 tsp Turmeric",
+      "1.5 tsp Kosher salt",
+      "5 oz Spinach"
+     ]
+    },
+    {
+     "name": "Tadka (spiced oil)",
+     "lines": [
+      "2 tbsp Neutral oil",
+      "1 each Yellow onion | chopped",
+      "4 clove Garlic | minced",
+      "1 tbsp Fresh ginger",
+      "2 tsp Cumin",
+      "1.5 tsp Garam masala",
+      "0.5 tsp Red pepper flakes"
+     ]
+    },
+    {
+     "name": "Finish",
+     "lines": [
+      "1 each Lemon | juiced",
+      "1 cup Greek yogurt | to top"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "simmer",
+     "m": 25,
+     "t": "Simmer lentils with 5 cups water, tomatoes, turmeric and salt 20–25 minutes, stirring now and then, until soft and thick."
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Tadka: cook onion in oil until golden, add garlic, ginger, cumin, garam masala and pepper flakes for 1 minute. Stir into the dal with the spinach and lemon juice."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion dal with rice. Keep yogurt separate and add after reheating."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": true,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Add a splash of water and microwave, stirring once. Top with cold yogurt.",
+   "chg": "Spice steps clarified as a tadka; lemon and yogurt listed as finishing ingredients.",
+   "src": "Adapted from Budget Bytes-style dal"
+  },
+  {
+   "id": "r27",
+   "name": "Jerk chicken with rice and peas",
+   "fmt": "Rice bowl",
+   "protein": "Chicken",
+   "cuisine": "Caribbean",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 25,
+    "t": 50
+   },
+   "heat": 3,
+   "comps": [
+    {
+     "name": "Jerk marinade",
+     "lines": [
+      "2.25 lb Chicken thighs",
+      "5 tbsp Jerk paste",
+      "1 each Lime | juiced",
+      "1 tbsp Low-sodium soy sauce",
+      "1 tbsp Brown sugar",
+      "3 clove Garlic | minced"
+     ]
+    },
+    {
+     "name": "Rice and peas (coconut)",
+     "lines": [
+      "2.5 cup Jasmine rice (dry)",
+      "1 can Light coconut milk",
+      "1 can Kidney beans (canned) | drained",
+      "1 tsp Dried thyme",
+      "0.5 tsp Ground allspice",
+      "0.25 cup Green onions",
+      "1 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Roasted peppers",
+     "lines": [
+      "2 each Bell pepper | strips",
+      "1 each Red onion | wedges",
+      "1 tbsp Neutral oil",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Serve with",
+     "lines": [
+      "1 each Lime | wedges"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 10,
+     "t": "Thin the jerk paste with lime juice, soy sauce and sugar; add garlic, coat the chicken and refrigerate 4–24 hours."
+    },
+    {
+     "k": "rice",
+     "m": 30,
+     "t": "Rice and peas: rinse the rice well. Cook with the coconut milk plus enough water for your cooker's total liquid, the thyme, allspice and salt. Fold in the warm beans and green onion."
+    },
+    {
+     "k": "oven",
+     "m": 25,
+     "t": "Roast chicken and peppers/onion (tossed with oil and salt) on separate sheet pans at 425°F 20–25 minutes, until chicken is charred at the edges and 165°F.",
+     "o": 425
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Slice chicken; portion with rice and peas and peppers. Lime wedges on the side."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked); coconut milk and kidney beans are built in",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered until steaming; squeeze lime on top.",
+   "chg": "Uses jarred jerk paste (scotch bonnet, allspice, thyme) instead of a mild spice mix; served Jamaican-style with coconut rice and kidney beans. Walkerswood is hot — start with 4 tbsp if unsure.",
+   "src": "Jerk paste method informed by Walkerswood-based recipes"
+  },
+  {
+   "id": "r28",
+   "name": "Cajun shrimp and rice skillet",
+   "fmt": "Rice bowl",
+   "protein": "Seafood",
+   "cuisine": "Cajun",
+   "store": "C",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 30
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Cajun seasoning",
+     "lines": [
+      "2 tsp Smoked paprika",
+      "1 tsp Garlic powder",
+      "1 tsp Onion powder",
+      "1 tsp Dried oregano",
+      "1 tsp Dried thyme",
+      "0.5 tsp Cayenne",
+      "0.5 tsp Black pepper",
+      "1 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Skillet",
+     "lines": [
+      "1.5 lb Shrimp | thawed",
+      "2 each Bell pepper | diced",
+      "1 each Yellow onion | diced",
+      "4 clove Garlic | minced",
+      "2 tbsp Olive oil",
+      "16 oz Frozen peas",
+      "1 each Lemon | juiced",
+      "0.25 cup Green onions"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 5,
+     "t": "Mix the seasoning. Toss the shrimp with half of it."
+    },
+    {
+     "k": "fresh",
+     "m": 10,
+     "t": "Cook peppers and onion in the oil with the rest of the seasoning 6–8 minutes; add garlic and peas for 2 minutes."
+    },
+    {
+     "k": "fresh",
+     "m": 5,
+     "t": "Add shrimp and cook 3–4 minutes, turning, until opaque (145°F). Finish with lemon juice and green onions."
+    },
+    {
+     "k": "fresh",
+     "m": 2,
+     "t": "Serve over rice — cook it first (about 25 minutes) or use rice cooked on prep day."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Best fresh. Leftovers: fridge up to 3 days; reheat once only.",
+   "reheat": "Reheat briefly — shrimp turns rubbery when reheated long.",
+   "chg": "Reclassified as cook-fresh (shrimp reheats poorly); full Cajun seasoning added.",
+   "src": "Classic Cajun seasoning blend"
+  },
+  {
+   "id": "n10",
+   "name": "Beef and broccoli",
+   "fmt": "Rice bowl",
+   "protein": "Beef",
+   "cuisine": "Chinese-American",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 30
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Beef",
+     "lines": [
+      "1.75 lb Flank steak | very thinly sliced against the grain",
+      "1 tbsp Cornstarch",
+      "1 tbsp Low-sodium soy sauce",
+      "2 tbsp Neutral oil"
+     ]
+    },
+    {
+     "name": "Sauce",
+     "lines": [
+      "4 tbsp Low-sodium soy sauce",
+      "2 tbsp Oyster sauce",
+      "1.5 tbsp Brown sugar",
+      "1 tbsp Toasted sesame oil",
+      "1 tbsp Cornstarch",
+      "0.5 cup Chicken broth",
+      "4 clove Garlic | minced",
+      "1 tbsp Fresh ginger"
+     ]
+    },
+    {
+     "name": "Broccoli",
+     "lines": [
+      "24 oz Broccoli"
+     ]
+    },
+    {
+     "name": "Plain rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "cold",
+     "m": 8,
+     "t": "Toss beef with cornstarch and soy sauce. Whisk the sauce ingredients."
+    },
+    {
+     "k": "stove",
+     "m": 6,
+     "t": "Steam or microwave the broccoli until bright green and just tender, 3–4 minutes."
+    },
+    {
+     "k": "stove",
+     "m": 12,
+     "t": "Sear beef in a very hot skillet with the oil in 2 batches, 1–2 minutes per side. Return all beef, add the sauce and simmer 1–2 minutes until thick. Toss with broccoli."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion the beef and broccoli over rice; cool before refrigerating or freezing."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving (≈1½ cups cooked)",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered until steaming.",
+   "chg": "New recipe.",
+   "src": "Classic Chinese-American takeout method"
+  },
+  {
+   "id": "r4",
+   "name": "Coconut-lime rice (side)",
+   "fmt": "Side",
+   "protein": "Plant-based",
+   "cuisine": "Thai-inspired",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 10,
+    "t": 45
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Coconut rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)",
+      "1 can Light coconut milk",
+      "1 each Lime | zest and juice",
+      "0.5 tsp Kosher salt"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 40,
+     "t": "Rinse the rice until the water runs mostly clear (important with coconut milk). Rice cooker: add coconut milk plus enough water to reach your cooker's normal total liquid. Oven (fluffiest): bring the coconut milk, 1 cup water and salt to a boil, pour over the rice in an 8-inch pan, cover tightly with foil and bake 40 minutes at 400°F, then rest 10 minutes."
+    },
+    {
+     "k": "cold",
+     "m": 3,
+     "t": "Fluff and add lime zest and juice."
+    },
+    {
+     "k": "pack",
+     "m": 5,
+     "t": "Cool promptly and refrigerate or freeze in portions."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving",
+   "coconut": false,
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Sprinkle with water and microwave covered.",
+   "chg": "Ratio set to RecipeTin Eats' tested 2 cups rice : 1 can coconut milk : about 1 cup water. Usually you'll use the per-recipe coconut rice option instead of this side.",
+   "src": "RecipeTin Eats coconut rice method"
+  },
+  {
+   "id": "r19",
+   "name": "Turkey meatball marinara pasta",
+   "fmt": "Pasta",
+   "protein": "Turkey",
+   "cuisine": "Italian",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 30,
+    "t": 50
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Meatballs",
+     "lines": [
+      "2 lb Ground turkey",
+      "1 each Eggs",
+      "0.5 cup Rolled oats | or breadcrumbs",
+      "1.5 oz Parmesan",
+      "4 clove Garlic | grated",
+      "1 tsp Dried oregano",
+      "1 tsp Kosher salt",
+      "0.5 tsp Black pepper",
+      "0.25 tsp Red pepper flakes"
+     ]
+    },
+    {
+     "name": "Marinara",
+     "lines": [
+      "1 can Crushed tomatoes",
+      "1 each Yellow onion | finely chopped",
+      "3 clove Garlic | minced",
+      "1 tbsp Olive oil",
+      "1 tsp Dried oregano",
+      "0.5 tsp Kosher salt",
+      "5 oz Spinach"
+     ]
+    },
+    {
+     "name": "Pasta",
+     "lines": [
+      "16 oz Pasta (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "To serve",
+     "lines": [
+      "1 oz Parmesan"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "oven",
+     "m": 20,
+     "t": "Mix the meatball ingredients gently, roll into about 24 balls and bake on an oiled sheet pan at 425°F 15–18 minutes until 165°F.",
+     "o": 425
+    },
+    {
+     "k": "simmer",
+     "m": 20,
+     "t": "Cook onion in oil 6 minutes, add garlic and oregano, then the crushed tomatoes and salt. Simmer 15 minutes; stir in spinach and the meatballs."
+    },
+    {
+     "k": "pasta",
+     "m": 12,
+     "t": "Boil the pasta in well-salted water 1–2 minutes short of the package time (it softens on reheating). Drain and toss with a little sauce."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion pasta, sauce and meatballs. Parmesan on top after reheating."
+    }
+   ],
+   "carbNote": "4 oz dry pasta per serving",
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Add 1–2 tbsp water and microwave covered, stirring once.",
+   "chg": "Turkey 1¾ → 2 lb and pasta 12 → 16 oz so recipes use whole packages; marinara spelled out.",
+   "src": "Adapted from Budget Bytes-style turkey meatballs"
+  },
+  {
+   "id": "r20",
+   "name": "Beef and lentil bolognese",
+   "fmt": "Pasta",
+   "protein": "Beef",
+   "cuisine": "Italian",
+   "store": "F",
+   "serv": 6,
+   "time": {
+    "a": 30,
+    "t": 60
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Bolognese",
+     "lines": [
+      "2 lb Ground beef",
+      "0.75 cup Red lentils (dry) | rinsed",
+      "1 can Crushed tomatoes",
+      "2 tbsp Tomato paste",
+      "1 each Yellow onion | finely chopped",
+      "2 each Carrot | finely chopped",
+      "5 clove Garlic | minced",
+      "2 tsp Dried oregano",
+      "2 tbsp Olive oil",
+      "1.5 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Pasta",
+     "lines": [
+      "24 oz Pasta (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "To serve",
+     "lines": [
+      "3 oz Parmesan"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "stove",
+     "m": 12,
+     "t": "Brown the beef in a large pot until no pink remains (160°F); spoon off excess fat. Add oil, onion, carrot and garlic and cook 6–8 minutes until soft."
+    },
+    {
+     "k": "simmer",
+     "m": 35,
+     "t": "Stir in tomato paste, then crushed tomatoes, lentils, oregano, salt, pepper and 2½ cups water. Simmer partly covered 30–35 minutes, stirring, until the lentils dissolve into the sauce."
+    },
+    {
+     "k": "pasta",
+     "m": 12,
+     "t": "Boil the pasta 1–2 minutes short of the package time; drain."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion. For the best texture, freeze sauce separately and boil pasta fresh for later portions."
+    }
+   ],
+   "carbNote": "4 oz dry pasta per serving",
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered with a splash of water.",
+   "chg": "Six servings now, so pasta and beef use whole packages; water quantity specified.",
+   "src": "Adapted from RecipeTin Eats-style bolognese"
+  },
+  {
+   "id": "r21",
+   "name": "Chicken pesto pasta with broccoli",
+   "fmt": "Pasta",
+   "protein": "Chicken",
+   "cuisine": "Italian",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 30
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Chicken",
+     "lines": [
+      "2 lb Chicken breast",
+      "1 tbsp Olive oil",
+      "1 tsp Kosher salt",
+      "0.5 tsp Black pepper",
+      "1 tsp Garlic powder"
+     ]
+    },
+    {
+     "name": "Pesto pasta",
+     "lines": [
+      "8 tbsp Pesto",
+      "12 oz Broccoli",
+      "10 oz Cherry tomatoes | halved",
+      "1 each Lemon | zest and juice",
+      "1.5 oz Parmesan"
+     ]
+    },
+    {
+     "name": "Pasta",
+     "lines": [
+      "16 oz Pasta (dry)"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "stove",
+     "m": 15,
+     "t": "Season the chicken and sear in oil over medium-high heat 5–6 minutes per side until 165°F. Rest, then slice."
+    },
+    {
+     "k": "pasta",
+     "m": 12,
+     "t": "Boil the pasta; add broccoli for the final 3 minutes. Reserve ½ cup pasta water, then drain."
+    },
+    {
+     "k": "cold",
+     "m": 5,
+     "t": "Toss the pasta and broccoli with pesto, lemon, tomatoes, Parmesan and enough pasta water to coat."
+    },
+    {
+     "k": "pack",
+     "m": 6,
+     "t": "Portion with sliced chicken. Eat within 3–4 days."
+    }
+   ],
+   "carbNote": "4 oz dry pasta per serving",
+   "keep": "Fridge 3–4 days. Freezing works but dulls the pesto.",
+   "reheat": "Good cold, or microwave with a splash of water.",
+   "chg": "Reclassified as early-week (pesto and broccoli are best refrigerated, not frozen).",
+   "src": "Adapted from Budget Bytes-style pesto pasta"
+  },
+  {
+   "id": "r22",
+   "name": "Greek chicken and orzo",
+   "fmt": "Pasta",
+   "protein": "Chicken",
+   "cuisine": "Greek",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 35
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Chicken",
+     "lines": [
+      "2 lb Chicken thighs | bite-size pieces",
+      "4 clove Garlic | minced",
+      "2 tsp Dried oregano",
+      "2 tbsp Olive oil",
+      "1 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Orzo",
+     "lines": [
+      "16 oz Orzo (dry)",
+      "3.5 cup Chicken broth"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Finish",
+     "lines": [
+      "5 oz Spinach",
+      "10 oz Cherry tomatoes | halved",
+      "2 each Lemon | zest and juice",
+      "4 oz Feta"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Brown the chicken with oregano, salt and pepper in the oil; remove. Add garlic and the dry orzo and toast 1 minute."
+    },
+    {
+     "k": "simmer",
+     "m": 15,
+     "t": "Add the broth and tomatoes, return the chicken and simmer covered, stirring often, 10–12 minutes until the orzo is tender and the chicken 165°F."
+    },
+    {
+     "k": "stove",
+     "m": 2,
+     "t": "Fold in spinach, lemon zest and juice."
+    },
+    {
+     "k": "pack",
+     "m": 6,
+     "t": "Portion and top with feta."
+    }
+   ],
+   "carbNote": "4 oz dry orzo per serving (broth scales with it)",
+   "keep": "Fridge 3–4 days (orzo keeps absorbing liquid; freezer okay but softer).",
+   "reheat": "Add a splash of water or broth and microwave.",
+   "chg": "Reclassified as early-week; the orzo's broth scales with the carb portion.",
+   "src": "Adapted from Budget Bytes Greek chicken and orzo"
+  },
+  {
+   "id": "r23",
+   "name": "Turkey chili with sweet potatoes",
+   "fmt": "Soup & chili",
+   "protein": "Turkey",
+   "cuisine": "American",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 20,
+    "t": 55
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Chili",
+     "lines": [
+      "2 lb Ground turkey",
+      "1 each Yellow onion | chopped",
+      "1 each Bell pepper | chopped",
+      "4 clove Garlic | minced",
+      "1 tbsp Neutral oil",
+      "1.25 lb Sweet potatoes | ½-inch cubes",
+      "2 can Kidney beans (canned) | drained",
+      "2 can Diced tomatoes",
+      "1 cup Chicken broth",
+      "4 tsp Chili powder",
+      "2 tsp Cumin",
+      "2 tsp Smoked paprika",
+      "1 pepper Chipotles in adobo | minced",
+      "1 tbsp Chipotles in adobo | adobo sauce",
+      "1.5 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Toppings (after reheating)",
+     "lines": [
+      "0.75 cup Greek yogurt",
+      "2 oz Shredded cheese",
+      "0.25 cup Green onions"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Rinse the rice and cook it in a rice cooker or covered pot."
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Brown the turkey with onion, pepper and garlic in the oil until the turkey is cooked through (165°F)."
+    },
+    {
+     "k": "simmer",
+     "m": 35,
+     "t": "Add sweet potatoes, beans, tomatoes, broth, spices, chipotle and salt. Simmer partly covered 30–35 minutes until the sweet potatoes are tender and the chili is thick."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion chili and rice separately or together. Toppings go on after reheating."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving",
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave covered, stirring once, until steaming.",
+   "chg": "Chipotle added for medium heat; rice added as the adjustable carb side.",
+   "src": "Adapted from Budget Bytes turkey chili"
+  },
+  {
+   "id": "r24",
+   "name": "White chicken chili",
+   "fmt": "Soup & chili",
+   "protein": "Chicken",
+   "cuisine": "American",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 20,
+    "t": 45
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Chili",
+     "lines": [
+      "2 lb Chicken breast",
+      "1 each Yellow onion | chopped",
+      "4 clove Garlic | minced",
+      "2 each Jalapeño | minced",
+      "1 tbsp Neutral oil",
+      "2 tsp Cumin",
+      "2 tsp Dried oregano",
+      "1 tsp Chili powder",
+      "4 cup Chicken broth",
+      "2 can White beans (canned) | drained",
+      "16 oz Frozen corn",
+      "1.5 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Finish",
+     "lines": [
+      "1 cup Greek yogurt",
+      "2 each Lime | juiced",
+      "0.25 cup Cilantro"
+     ]
+    },
+    {
+     "name": "Warm tortillas",
+     "lines": [
+      "10 each Tortillas"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "stove",
+     "m": 8,
+     "t": "Cook onion, garlic and jalapeño in oil 5 minutes; add cumin, oregano and chili powder for 1 minute."
+    },
+    {
+     "k": "simmer",
+     "m": 25,
+     "t": "Add broth, beans and whole chicken breasts. Simmer covered 18–20 minutes until the chicken reaches 165°F. Remove, shred and return with the corn; simmer 5 minutes. Mash some beans against the pot to thicken."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion. Stir yogurt, lime and cilantro into each portion after reheating (yogurt can split if boiled). Wrap tortillas separately."
+    }
+   ],
+   "carbNote": "2 large tortillas per serving",
+   "keep": "Fridge 3–4 days · freezer 2–3 months",
+   "reheat": "Microwave until steaming, then stir in yogurt and lime.",
+   "chg": "Jalapeños added for medium heat; tortillas are the adjustable carb.",
+   "src": "Adapted from Budget Bytes creamy white chicken chili"
+  },
+  {
+   "id": "r25",
+   "name": "Chicken tortilla soup",
+   "fmt": "Soup & chili",
+   "protein": "Chicken",
+   "cuisine": "Mexican",
+   "store": "F",
+   "serv": 5,
+   "time": {
+    "a": 20,
+    "t": 45
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Soup",
+     "lines": [
+      "2 lb Chicken breast",
+      "1 each Yellow onion | chopped",
+      "4 clove Garlic | minced",
+      "1 each Jalapeño | minced",
+      "1 tbsp Neutral oil",
+      "3 tsp Chili powder",
+      "2 tsp Cumin",
+      "1 pepper Chipotles in adobo | minced",
+      "2 can Diced tomatoes",
+      "5 cup Chicken broth",
+      "1 can Black beans (canned) | drained",
+      "16 oz Frozen corn",
+      "1.5 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Tortilla strips",
+     "lines": [
+      "10 each Tortillas | cut in strips",
+      "1 tbsp Neutral oil",
+      "0.25 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Toppings (after reheating)",
+     "lines": [
+      "2 each Avocado",
+      "2 each Lime | wedges",
+      "0.25 cup Cilantro",
+      "3 oz Shredded cheese"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "stove",
+     "m": 8,
+     "t": "Cook onion, garlic and jalapeño in oil 5 minutes; add spices and chipotle for 1 minute."
+    },
+    {
+     "k": "simmer",
+     "m": 25,
+     "t": "Add tomatoes, broth, beans and whole chicken breasts; simmer 18–20 minutes until chicken is 165°F. Shred, return with corn and simmer 5 minutes."
+    },
+    {
+     "k": "oven",
+     "m": 12,
+     "t": "Toss tortilla strips with oil and salt and bake at 400°F 10–12 minutes until crisp.",
+     "o": 400
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Portion soup. Store strips in an airtight bag at room temperature; add with toppings after reheating."
+    }
+   ],
+   "carbNote": "2 tortillas (as crispy strips) per serving",
+   "keep": "Fridge 3–4 days · freezer 2–3 months (strips: airtight, 1 week)",
+   "reheat": "Microwave until steaming; add strips, avocado, lime and cheese.",
+   "chg": "Chipotle and jalapeño for medium heat; strips are the adjustable carb.",
+   "src": "Adapted from Budget Bytes-style tortilla soup"
+  },
+  {
+   "id": "r6",
+   "name": "Chicken tinga burritos",
+   "fmt": "Burrito",
+   "protein": "Chicken",
+   "cuisine": "Mexican",
+   "store": "F",
+   "serv": 8,
+   "time": {
+    "a": 45,
+    "t": 60
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Tinga",
+     "lines": [
+      "2.5 lb Chicken breast | or thighs",
+      "1 each Yellow onion | sliced",
+      "4 clove Garlic",
+      "1 can Diced tomatoes",
+      "3 pepper Chipotles in adobo",
+      "3 tbsp Chipotles in adobo | adobo sauce",
+      "1 tsp Cumin",
+      "1 tsp Dried oregano",
+      "0.5 cup Chicken broth",
+      "1 tbsp Neutral oil",
+      "1 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Burrito filling",
+     "lines": [
+      "2 can Black beans (canned) | drained",
+      "8 oz Shredded cheese",
+      "8 each Tortillas"
+     ]
+    },
+    {
+     "name": "Cilantro-lime rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)",
+      "1 each Lime | juiced",
+      "0.25 cup Cilantro",
+      "0.5 tsp Kosher salt"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Cook the rice; season with lime, cilantro and salt. Spread on a sheet pan to cool."
+    },
+    {
+     "k": "simmer",
+     "m": 25,
+     "t": "Cook onion in oil 5 minutes. Blend tomatoes, chipotles, adobo, garlic, cumin, oregano, broth and salt; pour over the onion, add the chicken and simmer covered 18–20 minutes until 165°F. Shred and simmer uncovered until the sauce clings."
+    },
+    {
+     "k": "pack",
+     "m": 30,
+     "t": "Cool fillings completely. Lay out each tortilla: rice, beans, tinga, cheese. Fold in the sides and roll tightly. Wrap each in foil or parchment, then bag and freeze."
+    }
+   ],
+   "carbNote": "¼ cup dry rice inside each burrito (plus the tortilla)",
+   "keep": "Freezer 2–3 months · fridge 3–4 days",
+   "reheat": "From frozen: unwrap foil, wrap in a damp paper towel and microwave 2½–3 minutes, flipping halfway, until 165°F in the center. Or bake at 375°F 25–30 minutes in foil.",
+   "chg": "Batch of 8 for the freezer; full tinga sauce listed.",
+   "src": "Adapted from Budget Bytes freezer burritos"
+  },
+  {
+   "id": "r7",
+   "name": "Carnitas and bean burritos",
+   "fmt": "Burrito",
+   "protein": "Pork",
+   "cuisine": "Mexican",
+   "store": "F",
+   "serv": 8,
+   "time": {
+    "a": 40,
+    "t": 200
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Carnitas",
+     "lines": [
+      "3 lb Pork shoulder | 2-inch chunks, fat trimmed",
+      "1 each Orange | zest and juice",
+      "2 each Lime | juiced",
+      "1 each Yellow onion | quartered",
+      "6 clove Garlic | smashed",
+      "2 tsp Cumin",
+      "2 tsp Dried oregano",
+      "1 tsp Chili powder",
+      "2 leaf Bay leaves",
+      "2 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Burrito filling",
+     "lines": [
+      "2 can Black beans (canned) | drained",
+      "8 oz Shredded cheese",
+      "1 cup Salsa",
+      "8 each Tortillas"
+     ]
+    },
+    {
+     "name": "Cilantro-lime rice",
+     "lines": [
+      "2 cup Jasmine rice (dry)",
+      "1 each Lime | juiced",
+      "0.25 cup Cilantro",
+      "0.5 tsp Kosher salt"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "long",
+     "m": 180,
+     "t": "Toss pork with cumin, oregano, chili powder, salt and pepper in a Dutch oven. Add onion, garlic, bay leaves, orange zest and juice, lime juice and ½ cup water. Cover and braise at 325°F 2½–3 hours until fork-tender (or slow cooker 8 hours on low).",
+     "o": 325
+    },
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Cook the rice; season with lime, cilantro and salt. Cool on a sheet pan."
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Shred the pork, discard bay leaves and onion, and crisp in batches in a hot skillet with a few spoonfuls of the cooking fat."
+    },
+    {
+     "k": "pack",
+     "m": 30,
+     "t": "Cool fillings. Fill each tortilla with rice, beans, pork, salsa and cheese; roll tightly, wrap individually and freeze."
+    }
+   ],
+   "carbNote": "¼ cup dry rice inside each burrito (plus the tortilla)",
+   "keep": "Freezer 2–3 months · fridge 3–4 days",
+   "reheat": "Microwave from frozen in a damp paper towel 2½–3 minutes, flipping, until 165°F; or bake at 375°F in foil 25–30 minutes.",
+   "chg": "Batch of 8; braise temperature and time specified.",
+   "src": "Classic oven carnitas method"
+  },
+  {
+   "id": "r33",
+   "name": "Freezer breakfast burritos (or bowls)",
+   "fmt": "Breakfast",
+   "protein": "Eggs & turkey",
+   "cuisine": "American",
+   "store": "F",
+   "serv": 8,
+   "time": {
+    "a": 40,
+    "t": 50
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Turkey",
+     "lines": [
+      "1 lb Ground turkey",
+      "1 tsp Smoked paprika",
+      "0.5 tsp Garlic powder",
+      "0.25 tsp Red pepper flakes",
+      "0.5 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Eggs and vegetables",
+     "lines": [
+      "12 each Eggs",
+      "1 each Bell pepper | diced",
+      "0.5 each Yellow onion | diced",
+      "1 tbsp Neutral oil",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Breakfast potatoes",
+     "lines": [
+      "1.5 lb Potatoes | ½-inch dice",
+      "1 tbsp Olive oil",
+      "0.5 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Assembly",
+     "lines": [
+      "6 oz Shredded cheese",
+      "0.75 cup Salsa",
+      "8 each Tortillas"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "oven",
+     "m": 30,
+     "t": "Toss potatoes with oil and salt and roast at 425°F 25–30 minutes until crisp, stirring once.",
+     "o": 425
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Brown the turkey with paprika, garlic powder, pepper flakes and salt until 165°F."
+    },
+    {
+     "k": "stove",
+     "m": 8,
+     "t": "Soften pepper and onion in the oil, then scramble the beaten eggs with salt until just set (they finish on reheating)."
+    },
+    {
+     "k": "pack",
+     "m": 25,
+     "t": "Cool everything. Burritos: fill tortillas with potatoes, turkey, eggs, cheese and a spoon of salsa (too much salsa makes them soggy), roll tightly and wrap for the freezer. Bowls: skip the tortillas and divide into containers; add salsa after reheating."
+    }
+   ],
+   "carbNote": "about 3 oz potato per burrito",
+   "keep": "Freezer 2–3 months · fridge 3–4 days",
+   "reheat": "From frozen: damp paper towel, microwave 2–2½ minutes, flipping halfway, until hot in the center.",
+   "chg": "Country breakfast bowls merged in as the bowl variation (same ingredients). A dozen eggs so the carton is used up.",
+   "src": "Adapted from Budget Bytes freezer breakfast burritos"
+  },
+  {
+   "id": "r5",
+   "name": "Chicken shawarma pita plates",
+   "fmt": "Sandwich & wrap",
+   "protein": "Chicken",
+   "cuisine": "Middle Eastern",
+   "store": "F",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 40
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Shawarma marinade",
+     "lines": [
+      "2 lb Chicken thighs",
+      "3 tbsp Lemon | juice",
+      "4 clove Garlic | grated",
+      "2 tsp Cumin",
+      "2 tsp Ground coriander",
+      "2 tsp Smoked paprika",
+      "1 tsp Turmeric",
+      "0.5 tsp Cinnamon",
+      "0.25 tsp Cayenne",
+      "2 tbsp Olive oil",
+      "1.25 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Garlic yogurt sauce",
+     "lines": [
+      "1 cup Greek yogurt",
+      "1 clove Garlic | grated",
+      "1 tbsp Lemon | juice",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Salad",
+     "lines": [
+      "1 each English cucumber | diced",
+      "10 oz Cherry tomatoes | halved",
+      "6 oz Romaine | shredded",
+      "0.5 each Red onion | thinly sliced"
+     ]
+    },
+    {
+     "name": "Pita",
+     "lines": [
+      "8 each Pita"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 10,
+     "t": "Mix the marinade, coat the chicken and refrigerate 2–24 hours."
+    },
+    {
+     "k": "oven",
+     "m": 25,
+     "t": "Roast the chicken on a lined sheet pan at 425°F 20–25 minutes until charred at the edges and 165°F. Rest and slice.",
+     "o": 425
+    },
+    {
+     "k": "cold",
+     "m": 8,
+     "t": "Whisk the yogurt sauce. Chop the salad; keep it undressed."
+    },
+    {
+     "k": "pack",
+     "m": 6,
+     "t": "Portion chicken. Pack salad, sauce and pita separately; assemble when eating."
+    }
+   ],
+   "carbNote": "2 pitas per serving",
+   "keep": "Chicken: fridge 3–4 days, freezer 2–3 months. Salad and sauce: fridge 3–4 days.",
+   "reheat": "Reheat chicken until steaming; warm the pita; add cold salad and sauce.",
+   "chg": "Full spice mix and sauce listed; pita count doubled as the adjustable carb.",
+   "src": "Adapted from RecipeTin Eats chicken shawarma"
+  },
+  {
+   "id": "r26",
+   "name": "BBQ pulled chicken sandwiches",
+   "fmt": "Sandwich & wrap",
+   "protein": "Chicken",
+   "cuisine": "American",
+   "store": "F",
+   "serv": 6,
+   "time": {
+    "a": 25,
+    "t": 50
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Pulled chicken",
+     "lines": [
+      "2.75 lb Chicken breast",
+      "18 tbsp BBQ sauce",
+      "2 tsp Smoked paprika",
+      "1 tsp Garlic powder",
+      "1 tsp Kosher salt",
+      "0.5 cup Chicken broth"
+     ]
+    },
+    {
+     "name": "Yogurt slaw",
+     "lines": [
+      "14 oz Coleslaw mix",
+      "0.5 cup Greek yogurt",
+      "1 tbsp Dijon mustard",
+      "1 tbsp Rice vinegar",
+      "1 tsp Honey",
+      "0.25 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Buns and potato wedges",
+     "lines": [
+      "6 each Buns",
+      "2.25 lb Potatoes | wedges",
+      "2 tbsp Olive oil",
+      "0.75 tsp Kosher salt"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "simmer",
+     "m": 25,
+     "t": "Season chicken with paprika, garlic powder and salt. Simmer covered in the broth with half the BBQ sauce 20–25 minutes until 165°F (or slow cooker 4 hours on low). Shred and stir in the rest of the sauce."
+    },
+    {
+     "k": "oven",
+     "m": 30,
+     "t": "Toss potato wedges with oil and salt; roast at 425°F 25–30 minutes, flipping once.",
+     "o": 425
+    },
+    {
+     "k": "cold",
+     "m": 5,
+     "t": "Slaw: mix yogurt, mustard, vinegar, honey and salt; toss with the coleslaw mix."
+    },
+    {
+     "k": "pack",
+     "m": 6,
+     "t": "Pack chicken, slaw, buns and wedges separately. Freeze extra chicken; wedges and slaw are fridge-only (3–4 days)."
+    }
+   ],
+   "carbNote": "1 bun + about 6 oz potato per serving",
+   "keep": "Chicken: fridge 3–4 days, freezer 2–3 months. Slaw and wedges: fridge 3–4 days.",
+   "reheat": "Reheat chicken until steaming; reheat wedges in an air fryer or oven to re-crisp.",
+   "chg": "Bagged coleslaw mix replaces cabbage + carrots; six servings to use most of a bun pack.",
+   "src": "Adapted from Budget Bytes-style BBQ chicken"
+  },
+  {
+   "id": "r8",
+   "name": "Carne asada potato plates",
+   "fmt": "Potato plate",
+   "protein": "Beef",
+   "cuisine": "Mexican",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 30,
+    "t": 45
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Carne asada marinade",
+     "lines": [
+      "1.75 lb Flank steak",
+      "2 each Lime | juiced",
+      "1 each Orange | juiced",
+      "4 clove Garlic | minced",
+      "1 each Jalapeño | minced",
+      "0.25 cup Cilantro",
+      "2 tbsp Low-sodium soy sauce",
+      "2 tbsp Olive oil",
+      "1 tsp Cumin",
+      "1 tsp Chili powder",
+      "1 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Roasted potatoes and peppers",
+     "lines": [
+      "3 lb Potatoes | 1-inch cubes",
+      "2 each Bell pepper | strips",
+      "1 each Red onion | wedges",
+      "2 tbsp Olive oil",
+      "1 tsp Smoked paprika",
+      "1 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Lime yogurt sauce",
+     "lines": [
+      "0.5 cup Greek yogurt",
+      "0.5 each Lime | juiced",
+      "0.25 tsp Kosher salt"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 8,
+     "t": "Mix the marinade and coat the steak; refrigerate 2–12 hours."
+    },
+    {
+     "k": "oven",
+     "m": 35,
+     "t": "Toss potatoes, peppers and onion with oil, paprika and salt; roast at 425°F 30–35 minutes, stirring once.",
+     "o": 425
+    },
+    {
+     "k": "stove",
+     "m": 12,
+     "t": "Pat the steak dry and sear in a very hot skillet 4–5 minutes per side to at least 145°F. Rest 3+ minutes, then slice thinly across the grain."
+    },
+    {
+     "k": "cold",
+     "m": 3,
+     "t": "Whisk the lime yogurt sauce."
+    },
+    {
+     "k": "pack",
+     "m": 6,
+     "t": "Portion potatoes and steak; sauce on the side. Eat within 3 days."
+    }
+   ],
+   "carbNote": "12 oz potato per serving",
+   "keep": "Fridge, eat within 3 days. Don't freeze (steak and potatoes suffer).",
+   "reheat": "Reheat potatoes first, then add steak for the last 30 seconds — or eat the steak cold.",
+   "chg": "Reclassified as early-week; flank steak specified; more authentic marinade (citrus, cilantro, jalapeño, soy).",
+   "src": "Classic carne asada method"
+  },
+  {
+   "id": "r31",
+   "name": "Honey mustard pork and potatoes",
+   "fmt": "Potato plate",
+   "protein": "Pork",
+   "cuisine": "American",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 45
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Honey mustard pork",
+     "lines": [
+      "2 lb Pork tenderloin",
+      "3 tbsp Dijon mustard",
+      "2 tbsp Honey",
+      "4 clove Garlic | grated",
+      "1 tsp Dried thyme",
+      "1 tbsp Olive oil",
+      "1 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Roasted potatoes",
+     "lines": [
+      "3 lb Potatoes | 1-inch cubes",
+      "2 tbsp Olive oil",
+      "1 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Green beans",
+     "lines": [
+      "16 oz Green beans",
+      "1 tsp Olive oil",
+      "0.25 tsp Kosher salt"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "oven",
+     "m": 40,
+     "t": "Roast potatoes with oil and salt at 425°F 35–40 minutes. Rub pork with mustard, honey, garlic, thyme, oil, salt and pepper; add it to the oven for the last 20–25 minutes until 145°F, and green beans for the last 12 minutes.",
+     "o": 425
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Rest pork 3+ minutes, slice and portion. Eat within 3 days."
+    }
+   ],
+   "carbNote": "12 oz potato per serving",
+   "keep": "Fridge 3–4 days. Freezing dries the pork and softens the potatoes.",
+   "reheat": "Reheat gently (50% power) so the pork stays juicy.",
+   "chg": "Reclassified as early-week; one-oven timing.",
+   "src": "Adapted from Budget Bytes-style sheet pan pork"
+  },
+  {
+   "id": "r32",
+   "name": "Steak and roasted sweet potato bowls",
+   "fmt": "Potato plate",
+   "protein": "Beef",
+   "cuisine": "American",
+   "store": "C",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 40
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Sweet potatoes and broccoli",
+     "lines": [
+      "2.5 lb Sweet potatoes | 1-inch cubes",
+      "12 oz Broccoli",
+      "3 tbsp Olive oil",
+      "2 tsp Smoked paprika",
+      "1 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Steak",
+     "lines": [
+      "1.75 lb Sirloin steak",
+      "3 clove Garlic | smashed",
+      "0.75 tsp Kosher salt",
+      "0.5 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Lemon yogurt sauce",
+     "lines": [
+      "0.75 cup Greek yogurt",
+      "1 each Lemon | zest and juice",
+      "0.25 tsp Kosher salt"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 30,
+     "t": "Roast sweet potatoes with oil, paprika and salt at 425°F 25–30 minutes; add broccoli for the last 12–15 minutes. (Can be roasted on prep day and kept 3 days.)"
+    },
+    {
+     "k": "fresh",
+     "m": 12,
+     "t": "Season steak and sear in a very hot pan with the garlic 4–5 minutes per side to at least 145°F. Rest 3 minutes; slice across the grain."
+    },
+    {
+     "k": "fresh",
+     "m": 3,
+     "t": "Whisk the yogurt sauce and serve."
+    }
+   ],
+   "carbNote": "10 oz sweet potato per serving",
+   "keep": "Best fresh; leftovers fridge 3 days.",
+   "reheat": "Eat steak cold or add it to hot vegetables for 30 seconds.",
+   "chg": "Reclassified as cook-fresh (steak quality); sweet potatoes measured by weight.",
+   "src": "Classic sheet pan method"
+  },
+  {
+   "id": "r29",
+   "name": "Sesame peanut noodles with crispy tofu",
+   "fmt": "Salad & noodles",
+   "protein": "Tofu & legumes",
+   "cuisine": "Asian-inspired",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 30,
+    "t": 40
+   },
+   "heat": 2,
+   "comps": [
+    {
+     "name": "Crispy tofu",
+     "lines": [
+      "2 block Extra-firm tofu | pressed, cubed",
+      "1 tbsp Cornstarch",
+      "1 tbsp Neutral oil",
+      "1 tbsp Low-sodium soy sauce"
+     ]
+    },
+    {
+     "name": "Peanut dressing",
+     "lines": [
+      "6 tbsp Peanut butter",
+      "4 tbsp Low-sodium soy sauce",
+      "3 tbsp Rice vinegar",
+      "1.5 tbsp Honey",
+      "1 tbsp Toasted sesame oil",
+      "1 tbsp Fresh ginger",
+      "2 clove Garlic | grated",
+      "1 each Lime | juiced",
+      "1 tbsp Chili crisp | or sriracha"
+     ]
+    },
+    {
+     "name": "Vegetables",
+     "lines": [
+      "12 oz Frozen edamame",
+      "14 oz Coleslaw mix",
+      "1 each English cucumber | matchsticks",
+      "0.25 cup Green onions",
+      "1 tbsp Sesame seeds"
+     ]
+    },
+    {
+     "name": "Noodles",
+     "lines": [
+      "16 oz Pasta (dry) | spaghetti or linguine"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "oven",
+     "m": 25,
+     "t": "Toss tofu with cornstarch, oil and soy sauce; roast at 425°F 22–25 minutes, flipping once.",
+     "o": 425
+    },
+    {
+     "k": "pasta",
+     "m": 12,
+     "t": "Boil the spaghetti, adding edamame for the last 3 minutes. Rinse under cold water and drain well."
+    },
+    {
+     "k": "cold",
+     "m": 8,
+     "t": "Whisk the dressing with 3–4 tbsp hot water until pourable."
+    },
+    {
+     "k": "pack",
+     "m": 8,
+     "t": "Toss noodles with three-quarters of the dressing and the slaw. Portion with tofu; keep cucumber, remaining dressing and garnishes separate."
+    }
+   ],
+   "carbNote": "4 oz dry noodles per serving",
+   "keep": "Fridge 3–4 days. Don't freeze.",
+   "reheat": "Serve cold; loosen with a splash of water and the reserved dressing.",
+   "chg": "Rice noodles swapped for wheat spaghetti (rice noodles harden in the fridge); bagged slaw; dressing increased.",
+   "src": "Adapted from Budget Bytes-style peanut noodles"
+  },
+  {
+   "id": "r30",
+   "name": "Mediterranean turkey quinoa salad",
+   "fmt": "Salad & noodles",
+   "protein": "Turkey",
+   "cuisine": "Mediterranean",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 35
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Turkey",
+     "lines": [
+      "2 lb Ground turkey",
+      "3 clove Garlic | minced",
+      "2 tsp Dried oregano",
+      "1 tbsp Olive oil",
+      "1 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Quinoa",
+     "lines": [
+      "2 cup Quinoa (dry) | rinsed"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Salad",
+     "lines": [
+      "1 each English cucumber | diced",
+      "10 oz Cherry tomatoes | halved",
+      "0.5 each Red onion | finely diced",
+      "1 can Chickpeas (canned) | drained",
+      "0.5 cup Parsley",
+      "4 oz Feta"
+     ]
+    },
+    {
+     "name": "Lemon dressing",
+     "lines": [
+      "2 each Lemon | juiced",
+      "3 tbsp Olive oil",
+      "1 tsp Dijon mustard",
+      "0.5 tsp Kosher salt"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "stove",
+     "m": 18,
+     "t": "Simmer quinoa in 3½ cups salted water, covered, 15 minutes; rest 5 minutes and fluff. Spread to cool."
+    },
+    {
+     "k": "stove",
+     "m": 10,
+     "t": "Brown the turkey with garlic, oregano, oil and salt until 165°F. Cool."
+    },
+    {
+     "k": "cold",
+     "m": 10,
+     "t": "Chop the vegetables; whisk the dressing."
+    },
+    {
+     "k": "pack",
+     "m": 6,
+     "t": "Portion quinoa, turkey and salad; keep dressing and feta separate. Eat within 3–4 days."
+    }
+   ],
+   "carbNote": "½ cup dry quinoa per serving (≈1½ cups cooked)",
+   "keep": "Fridge 3–4 days. Don't freeze.",
+   "reheat": "Serve cold or with the turkey warmed.",
+   "chg": "Quinoa raised to one full 12 oz bag; turkey to 2 lb (whole packs); dressing listed.",
+   "src": "Adapted from Budget Bytes Mediterranean turkey bowls"
+  },
+  {
+   "id": "r35",
+   "name": "Blueberry banana overnight oats",
+   "fmt": "Breakfast",
+   "protein": "Dairy & oats",
+   "cuisine": "American",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 10,
+    "t": 10
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Oat base",
+     "lines": [
+      "2 cup Rolled oats",
+      "2 cup Milk"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Mix-ins",
+     "lines": [
+      "2 cup Greek yogurt",
+      "4 tbsp Chia seeds",
+      "1 tsp Cinnamon",
+      "2 tbsp Honey",
+      "8 oz Frozen blueberries",
+      "4 tbsp Peanut butter"
+     ]
+    },
+    {
+     "name": "Add fresh",
+     "lines": [
+      "2 each Banana"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "night",
+     "m": 10,
+     "t": "In 4 jars, mix oats, milk, yogurt, chia, cinnamon and honey. Top with blueberries and a spoon of peanut butter. Refrigerate overnight."
+    },
+    {
+     "k": "pack",
+     "m": 1,
+     "t": "Add sliced banana when eating. Make at most 4 days ahead."
+    }
+   ],
+   "carbNote": "½ cup oats + ½ cup milk per jar",
+   "keep": "Fridge up to 4 days.",
+   "reheat": "Eat cold.",
+   "chg": "Honey added for carbs and taste; oats and milk are the adjustable carb.",
+   "src": "Original recipe (adapted from Budget Bytes)"
+  },
+  {
+   "id": "r36",
+   "name": "Daily recovery smoothie",
+   "fmt": "Smoothie",
+   "protein": "Dairy & oats",
+   "cuisine": "American",
+   "store": "C",
+   "serv": 1,
+   "time": {
+    "a": 5,
+    "t": 5
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Smoothie",
+     "lines": [
+      "1 cup Milk",
+      "0.5 cup Greek yogurt",
+      "0.5 cup Frozen blueberries",
+      "1 tbsp Chia seeds",
+      "1 tbsp Peanut butter"
+     ]
+    },
+    {
+     "name": "Carbs",
+     "lines": [
+      "1 each Banana",
+      "0.25 cup Rolled oats"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 5,
+     "t": "Blend everything with ice or water to the thickness you like. Drink fresh. For speed, pre-portion the dry and frozen ingredients in bags."
+    }
+   ],
+   "carbNote": "1 banana + ¼ cup oats",
+   "keep": "Blend fresh; pre-portioned freezer packs keep 2–3 months.",
+   "reheat": "—",
+   "chg": "Original Google Doc smoothie, unchanged. Approx. 450–550 kcal and 23–32 g protein. Optional: 3 g creatine (toggle) or a scoop of whey if protein is short. If exercising soon, go lighter on peanut butter and chia.",
+   "src": "Original family recipe (Google Doc)",
+   "creatine": true
+  },
+  {
+   "id": "r37",
+   "name": "Greek yogurt fruit crunch",
+   "fmt": "Snack",
+   "protein": "Dairy & oats",
+   "cuisine": "Greek-inspired",
+   "store": "C",
+   "serv": 1,
+   "time": {
+    "a": 5,
+    "t": 5
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Bowl",
+     "lines": [
+      "1 cup Greek yogurt",
+      "0.5 cup Frozen blueberries | thawed",
+      "1 each Banana",
+      "0.25 cup Rolled oats",
+      "1 tbsp Pumpkin seeds",
+      "1 tbsp Honey"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 5,
+     "t": "Thaw berries in the fridge overnight. Layer yogurt, berries, oats and pumpkin seeds; add banana and honey."
+    }
+   ],
+   "keep": "Assemble fresh.",
+   "reheat": "—",
+   "chg": "Original recipe.",
+   "src": "Original family recipe (Google Doc)"
+  },
+  {
+   "id": "r38",
+   "name": "Pregame bagel, banana and honey",
+   "fmt": "Snack",
+   "protein": "Plant-based",
+   "cuisine": "American",
+   "store": "C",
+   "serv": 1,
+   "time": {
+    "a": 3,
+    "t": 3
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Snack",
+     "lines": [
+      "1 each Bagels",
+      "1 each Banana",
+      "1 tbsp Honey"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 3,
+     "t": "Toast the bagel and add honey; eat with the banana and water. Good 1–3 hours before playing; scale to hunger and how your stomach feels."
+    }
+   ],
+   "keep": "—",
+   "reheat": "—",
+   "chg": "Original recipe (about 100 g carbohydrate).",
+   "src": "Original family recipe (Google Doc)",
+   "pregame": true
+  },
+  {
+   "id": "n1",
+   "name": "Freezer egg and cheese breakfast sandwiches",
+   "fmt": "Breakfast",
+   "protein": "Eggs & turkey",
+   "cuisine": "American",
+   "store": "F",
+   "serv": 12,
+   "time": {
+    "a": 30,
+    "t": 45
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Sheet-pan eggs",
+     "lines": [
+      "12 each Eggs",
+      "0.5 cup Milk",
+      "0.5 tsp Kosher salt",
+      "0.25 tsp Black pepper"
+     ]
+    },
+    {
+     "name": "Turkey sausage patties",
+     "lines": [
+      "1 lb Ground turkey",
+      "1 tsp Smoked paprika",
+      "0.5 tsp Garlic powder",
+      "0.25 tsp Red pepper flakes",
+      "1 tsp Brown sugar",
+      "0.75 tsp Kosher salt"
+     ]
+    },
+    {
+     "name": "Assembly",
+     "lines": [
+      "12 each English muffins",
+      "6 oz Shredded cheese"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "oven",
+     "m": 18,
+     "t": "Whisk eggs, milk, salt and pepper; pour into a greased, parchment-lined 9x13 or quarter sheet pan and bake at 350°F 15–18 minutes until just set. Cut into 12 squares.",
+     "o": 350
+    },
+    {
+     "k": "stove",
+     "m": 12,
+     "t": "Mix turkey with the seasonings, form 12 thin patties and cook in a skillet 3–4 minutes per side until 165°F."
+    },
+    {
+     "k": "pack",
+     "m": 15,
+     "t": "Cool. Build sandwiches with egg, patty and cheese on split muffins; wrap individually and freeze."
+    }
+   ],
+   "keep": "Freezer 2 months · fridge 3–4 days",
+   "reheat": "Unwrap, wrap in a paper towel and microwave from frozen 60–90 seconds, flipping once.",
+   "chg": "New recipe.",
+   "src": "Common freezer breakfast method"
+  },
+  {
+   "id": "n2",
+   "name": "Blueberry banana baked oatmeal",
+   "fmt": "Breakfast",
+   "protein": "Dairy & oats",
+   "cuisine": "American",
+   "store": "F",
+   "serv": 6,
+   "time": {
+    "a": 10,
+    "t": 50
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Baked oatmeal",
+     "lines": [
+      "3 cup Rolled oats",
+      "2 tsp Baking powder",
+      "2 tsp Cinnamon",
+      "0.5 tsp Kosher salt",
+      "2.5 cup Milk",
+      "2 each Eggs",
+      "3 each Banana | mashed",
+      "5 tbsp Honey",
+      "2 tbsp Chia seeds",
+      "8 oz Frozen blueberries"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "oven",
+     "m": 40,
+     "t": "Mix oats, baking powder, cinnamon, salt and chia. Whisk milk, eggs, mashed banana and honey; combine, fold in blueberries and pour into a greased 9x13 pan. Bake at 375°F 35–40 minutes until set.",
+     "o": 375
+    },
+    {
+     "k": "pack",
+     "m": 5,
+     "t": "Cool and cut into 6 large squares. Refrigerate or freeze individually."
+    }
+   ],
+   "keep": "Fridge 5 days · freezer 2–3 months",
+   "reheat": "Microwave 45–60 seconds (from frozen 1½–2 minutes). Add Greek yogurt for protein.",
+   "chg": "New recipe — carb-rich, portable breakfast.",
+   "src": "Common baked oatmeal ratios"
+  },
+  {
+   "id": "n3",
+   "name": "Salmon onigiri (rice balls)",
+   "fmt": "Snack",
+   "protein": "Fish",
+   "cuisine": "Japanese",
+   "store": "E",
+   "serv": 4,
+   "time": {
+    "a": 25,
+    "t": 40
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Rice",
+     "lines": [
+      "2 cup Jasmine rice (dry) | or short-grain sushi rice",
+      "1 tsp Kosher salt"
+     ],
+     "carb": true
+    },
+    {
+     "name": "Salmon filling",
+     "lines": [
+      "2 can Canned salmon | drained",
+      "2 tbsp Greek yogurt",
+      "1 tbsp Sriracha",
+      "1 tsp Low-sodium soy sauce",
+      "2 tbsp Green onions"
+     ]
+    },
+    {
+     "name": "Wrap",
+     "lines": [
+      "8 sheet Nori",
+      "1 tbsp Sesame seeds"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "rice",
+     "m": 25,
+     "t": "Cook the rice and season with salt while warm."
+    },
+    {
+     "k": "cold",
+     "m": 5,
+     "t": "Mix the salmon, yogurt, sriracha, soy sauce and green onion."
+    },
+    {
+     "k": "pack",
+     "m": 15,
+     "t": "With wet hands, flatten a portion of warm rice, add a spoon of filling, close and press into a triangle (about 8 total). Sprinkle with sesame and wrap in plastic. Add nori when eating so it stays crisp."
+    }
+   ],
+   "carbNote": "½ cup dry rice per 2 rice balls",
+   "keep": "Fridge up to 2 days (rice firms up when cold).",
+   "reheat": "Microwave 15–20 seconds to soften the rice, then add nori.",
+   "pregame": true,
+   "chg": "New recipe — portable, carb-rich pregame snack with omega-3.",
+   "src": "Traditional onigiri method"
+  },
+  {
+   "id": "n4",
+   "name": "Canned salmon rice bowls",
+   "fmt": "Rice bowl",
+   "protein": "Fish",
+   "cuisine": "Japanese-inspired",
+   "store": "C",
+   "serv": 2,
+   "time": {
+    "a": 10,
+    "t": 10
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Bowl",
+     "lines": [
+      "2 can Canned salmon | drained",
+      "1 each English cucumber | diced",
+      "1 each Avocado",
+      "4 oz Frozen edamame | thawed",
+      "1 tbsp Low-sodium soy sauce",
+      "1 tbsp Sesame seeds"
+     ]
+    },
+    {
+     "name": "Spicy yogurt sauce",
+     "lines": [
+      "3 tbsp Greek yogurt",
+      "1 tbsp Sriracha"
+     ]
+    },
+    {
+     "name": "Rice",
+     "lines": [
+      "1 cup Jasmine rice (dry) | or 3 cups cooked rice from prep day"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 10,
+     "t": "Warm the cooked rice. Top with salmon, cucumber, avocado and edamame; drizzle with soy, the spicy yogurt sauce and sesame seeds."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving",
+   "keep": "Assemble fresh.",
+   "reheat": "—",
+   "chg": "New no-cook option for fish twice a week.",
+   "src": "Common salmon bowl"
+  },
+  {
+   "id": "n5",
+   "name": "Leftover fried rice",
+   "fmt": "Rice bowl",
+   "protein": "Eggs & turkey",
+   "cuisine": "Chinese-American",
+   "store": "C",
+   "serv": 4,
+   "time": {
+    "a": 20,
+    "t": 20
+   },
+   "heat": 1,
+   "comps": [
+    {
+     "name": "Fried rice",
+     "lines": [
+      "6 each Eggs | beaten",
+      "12 oz Frozen mixed vegetables",
+      "0.33 cup Green onions",
+      "3 clove Garlic | minced",
+      "3 tbsp Low-sodium soy sauce",
+      "1 tbsp Oyster sauce",
+      "1 tbsp Toasted sesame oil",
+      "2 tbsp Neutral oil",
+      "1 tbsp Chili crisp | optional"
+     ]
+    },
+    {
+     "name": "Rice",
+     "lines": [
+      "2 cup Jasmine rice (dry) | ≈6 cups cold cooked rice"
+     ],
+     "carb": true
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 5,
+     "t": "Use cold, day-old rice (cook extra on prep day). Scramble the eggs in half the oil; remove."
+    },
+    {
+     "k": "fresh",
+     "m": 12,
+     "t": "Stir-fry vegetables and garlic in the rest of the oil 3 minutes on high, add rice and press it into the pan until hot and toasty, 5–6 minutes. Add soy, oyster sauce, sesame oil, eggs and green onions. Add any leftover meat."
+    }
+   ],
+   "carbNote": "½ cup dry rice per serving",
+   "keep": "Fridge 3–4 days.",
+   "reheat": "Microwave until steaming.",
+   "chg": "New end-of-week recipe that uses up rice and eggs.",
+   "src": "Classic fried rice method"
+  },
+  {
+   "id": "n6",
+   "name": "Peanut butter, banana and honey sandwich",
+   "fmt": "Snack",
+   "protein": "Plant-based",
+   "cuisine": "American",
+   "store": "C",
+   "serv": 1,
+   "time": {
+    "a": 3,
+    "t": 3
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Sandwich",
+     "lines": [
+      "2 slice Sandwich bread",
+      "2 tbsp Peanut butter",
+      "1 each Banana | sliced",
+      "1 tbsp Honey"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 3,
+     "t": "Spread peanut butter, add banana and honey. Pack for school or 2–3 hours before practice."
+    }
+   ],
+   "keep": "Make same day.",
+   "reheat": "—",
+   "pregame": true,
+   "chg": "New portable snack (about 80 g carbohydrate).",
+   "src": "—"
+  },
+  {
+   "id": "n7",
+   "name": "Peanut butter oat energy bites",
+   "fmt": "Snack",
+   "protein": "Plant-based",
+   "cuisine": "American",
+   "store": "F",
+   "serv": 8,
+   "time": {
+    "a": 15,
+    "t": 45
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Bites",
+     "lines": [
+      "2 cup Rolled oats",
+      "10 tbsp Peanut butter",
+      "5 tbsp Honey",
+      "2 tbsp Chia seeds",
+      "3 oz Mini chocolate chips",
+      "1 tsp Cinnamon",
+      "0.25 tsp Kosher salt"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "cold",
+     "m": 15,
+     "t": "Stir everything together, chill 30 minutes, then roll into 24 balls (3 per serving)."
+    },
+    {
+     "k": "pack",
+     "m": 2,
+     "t": "Refrigerate in a container or freeze on a tray, then bag."
+    }
+   ],
+   "keep": "Fridge 1 week · freezer 3 months",
+   "reheat": "Eat cold or straight from the freezer.",
+   "chg": "New grab-and-go snack.",
+   "src": "Common no-bake energy bites"
+  },
+  {
+   "id": "n8",
+   "name": "Chocolate milk recovery",
+   "fmt": "Snack",
+   "protein": "Dairy & oats",
+   "cuisine": "American",
+   "store": "C",
+   "serv": 1,
+   "time": {
+    "a": 1,
+    "t": 1
+   },
+   "heat": 0,
+   "comps": [
+    {
+     "name": "Drink",
+     "lines": [
+      "2 cup Chocolate milk"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "k": "fresh",
+     "m": 1,
+     "t": "Drink 16 oz within an hour after hard practices or games, especially when your next meal is far away."
+    }
+   ],
+   "keep": "Fridge.",
+   "reheat": "—",
+   "chg": "New — inexpensive carbs and protein after training (about 60 g carbohydrate, 16 g protein).",
+   "src": "—"
+  }
+ ],
+ "presets": [
+  {
+   "name": "Original 15 bowls",
+   "plan": {
+    "r1": 5,
+    "r2": 5,
+    "r3": 5
+   }
+  },
+  {
+   "name": "Freezer stock-up",
+   "plan": {
+    "r6": 8,
+    "r7": 8,
+    "r33": 8,
+    "n1": 12
+   }
+  },
+  {
+   "name": "Asian week",
+   "plan": {
+    "r9": 4,
+    "r14": 4,
+    "r11": 5,
+    "r36": 7
+   }
+  }
+ ]
+}
