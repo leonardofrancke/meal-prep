@@ -76,5 +76,7 @@ Updates never touch saved data, and the app saves a copy right before switching.
   backup/restore, plan links, offline mode, automatic copies and basic mobile usability.
 - `python3 tests/update_test.py`: a new version shows Update, keeps all data, and removes only this app's old cache.
 
+The typeface is Atkinson Hyperlegible Next (SIL Open Font License, `fonts/OFL.txt`), bundled so the app works offline.
+
 Nutrition numbers are estimates from typical ingredient values (±10–20%). Targets are adjustable starting points
 based on the ACSM / Academy of Nutrition and Dietetics / Dietitians of Canada position stand; not medical advice.
