@@ -343,9 +343,9 @@
    ],
    "buy": {
     "pk": 6,
-    "u": "1 lb bag",
-    "pl": "1 lb bags",
-    "d": "about 6 carrots"
+    "u": "bag",
+    "pl": "bags",
+    "d": "1 lb, about 6 carrots"
    },
    "keep": "produce",
    "pl": "Carrots"

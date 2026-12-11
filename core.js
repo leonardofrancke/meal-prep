@@ -109,17 +109,22 @@
       const rest = tsp - t.v * 3;
       return t.s + ' tbsp' + (rest >= 0.4 ? ' + ' + frac(rest, [0.25, 0.5, 0.75]).s + ' tsp' : '');
     }
-    return frac(tsp, [0.125, 0.25, 0.5, 0.75]).s + ' tsp';
+    return frac(Math.max(tsp, 0.125), [0.125, 0.25, 0.5, 0.75]).s + ' tsp';
   }
+  // tiny amounts (e.g. one serving of a 5-serving recipe) never round down to "0"
+  const tiny = q => q < 0.17 ? '⅛' : '¼';
   function fmtCount(q) {
+    if (q > EPS && q < 0.25) return tiny(q);
     if (q < 3) return frac(q, [0.25, 0.5, 0.75]).s;
     if (q < 10) return frac(q, [0.5]).s;
     return String(Math.round(q));
   }
   function fmtWeight(q, unit) {
-    if (unit === 'g') return Math.round(q) + ' g';
+    if (unit === 'g') return Math.max(1, Math.round(q)) + ' g';
+    if (unit === 'lb' && q < 0.25) return fmtWeight(q * 16, 'oz');
     if (unit === 'lb') return frac(q, [0.25, 0.5, 0.75]).s + ' lb';
     if (q >= 16 && Math.abs(q / 16 - Math.round(q / 16 * 4) / 4) < 0.02) return frac(q / 16, [0.25, 0.5, 0.75]).s + ' lb';
+    if (q > EPS && q < 0.25) return tiny(q) + ' oz';
     return (q < 1 ? frac(q, [0.25, 0.5, 0.75]).s : frac(q, [0.5]).s) + ' oz';
   }
   /** Amount + unit text, e.g. "1⅓ cups", "2½ lb", "3" (count) */

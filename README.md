@@ -45,7 +45,7 @@ iCloud Drive now and then; the app reminds you after two weeks.
 ## Updating the app (for the maintainer)
 
 1. Edit the files and commit them to `main`.
-2. Bump the version in **both** `sw.js` (`VERSION = PREFIX + '2.0.2'`) and `app.js` (`const VERSION = '2.0.2'`).
+2. Bump the version number in **both** `sw.js` (`VERSION = PREFIX + '…'`) and `app.js` (`const VERSION = '…'`), e.g. 2.0.2 → 2.0.3.
 3. Open the app: it shows **A new version is ready → Update**.
 
 Updates never touch saved data, and the app saves a copy right before switching. Rules that keep it that way:

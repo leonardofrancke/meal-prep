@@ -3,7 +3,7 @@
   'use strict';
   const C = window.Core;
   const KEY = 'mealprep-v2', PREV = 'mealprep-v2-prev', PRE_UPDATE = 'mealprep-v2-preupdate', HINT = 'mealprep-install-hint', TIP = 'mealprep-tipoff';
-  const VERSION = '2.0.1';
+  const VERSION = '2.0.2';
   const FMT_ORDER = ['Rice bowl', 'Curry', 'Pasta', 'Soup & chili', 'Burrito', 'Sandwich & wrap', 'Potato plate', 'Salad & noodles', 'Breakfast', 'Smoothie', 'Snack', 'Side'];
   const KIND = { night: 'Night before', long: 'Long cook', oven: 'Oven', rice: 'Rice', pasta: 'Pasta', stove: 'Stovetop', simmer: 'Simmer', cold: 'No-cook prep', pack: 'Portion & store', fresh: 'Cook' };
   const HEAT = ['Mild', 'Mild–medium', 'Medium', 'Medium–hot'];
@@ -171,9 +171,9 @@
   function installHint() {
     if (isStandalone() || localStorage.getItem(HINT)) return '';
     const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    return `<div class="info noprint"><div class="row" style="align-items:flex-start"><div class="grow"><strong>Install on your iPhone</strong><br>
-      ${ios ? 'In Safari, tap Share, then <b>Add to Home Screen</b>.' : 'On iPhone, open this page in Safari, tap Share, then <b>Add to Home Screen</b>.'}
-      Use the Home Screen app from then on: it works offline, and iOS keeps its data separately from Safari tabs.</div>
+    return `<div class="info noprint"><div class="row" style="align-items:flex-start"><div class="grow"><strong>Install the app</strong><br>
+      ${ios ? 'In Safari, tap Share, then <b>Add to Home Screen</b>. Use the Home Screen icon from then on: it works offline and keeps your data safe from Safari’s cleanup.'
+        : 'iPhone: open this page in Safari → Share → <b>Add to Home Screen</b>. Mac: Safari → File → <b>Add to Dock</b>, or the install button in Chrome’s address bar. Each installed copy keeps its own data.'}</div>
       <button class="btn ghost small" data-act="dismiss-hint" aria-label="Dismiss">✕</button></div></div>`;
   }
   function planView() {
