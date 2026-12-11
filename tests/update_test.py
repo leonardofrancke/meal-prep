@@ -33,12 +33,17 @@ try:
         open(swp, "w").write(re.sub(r"(VERSION = PREFIX \+ ')[\d.]+", r"\g<1>9.9.9", s))
         ap = os.path.join(tmp, "app.js"); s = open(ap).read()
         open(ap, "w").write(re.sub(r"const VERSION = '[\d.]+'", "const VERSION = '9.9.9'", s))
+        # while typing, the app waits and offers an Update button instead of reloading under you
+        pg.focus("#search")
         pg.evaluate("navigator.serviceWorker.getRegistration().then(r => r.update())")
         pg.wait_for_selector("button[data-act=update]", timeout=15000)
-        check("update banner appears after deploying a new version", True)
+        check("busy: shows an Update button instead of reloading", True)
+        # leaving the app (or not typing) applies it automatically
         with pg.expect_navigation(timeout=15000):
-            pg.click("button[data-act=update]")
+            pg.evaluate("document.activeElement.blur(); Object.defineProperty(document, 'visibilityState', {value: 'hidden', configurable: true}); document.dispatchEvent(new Event('visibilitychange'))")
+        check("update installs itself when you leave the app", True)
         pg.wait_for_selector(".recipe", timeout=10000)
+        check("confirms the update", pg.locator("#toast", has_text="Updated").count() == 1 or pg.wait_for_selector("#toast.show", timeout=3000) is not None)
         for i in range(20):
             if sorted(pg.evaluate("caches.keys()")) == ["mealprep-9.9.9", "other-site-v1"]: break
             pg.wait_for_timeout(500)
