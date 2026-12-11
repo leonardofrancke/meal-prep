@@ -276,3 +276,18 @@ test('future library edits never lose saved favorites, ratings, pantry, staples 
   assert.equal(b.combos.length, 1); assert.equal(b.combos[0].name, 'Usual');
   assert.deepEqual(b.orphans, {});
 });
+
+test('every recipe at every serving count and carb portion shows real amounts (never 0, NaN or doubled numbers)', () => {
+  for (const r of lib.recipes) for (const carb of C.CARB_STEPS) for (const n of [1, 2, r.serv, 30]) {
+    for (const rice of ['plain', 'coconut']) for (const l of C.recipeLines(r, n, carb, rice)) {
+      const t = C.fmtLine(l.line, l.scale, lib.items);
+      assert.ok(!/NaN|undefined|Infinity|^0\b|^$/.test(t.amt), `${r.id} ×${n} ${carb}: "${t.amt} ${t.name}"`);
+    }
+    const s = st(); s.plan[r.id] = { n, c: carb, rice: 'plain' };
+    for (const [k, q] of Object.entries(C.totals(s, lib))) {
+      const p = C.purchase(lib.items[k], q), f = C.fmtBase(q, lib.items[k]);
+      assert.ok(!/^0\b|NaN/.test(f) && !/^\d+ \d/.test(p.text), `${r.id} ×${n}: ${k} "${p.text}" / "${f}"`);
+    }
+  }
+  assert.equal(C.fmtAmount(0.1, 'each'), '⅛'); assert.equal(C.fmtAmount(0.06, 'tsp'), '⅛ tsp'); assert.equal(C.fmtAmount(0.05, 'oz'), '⅛ oz');
+});
