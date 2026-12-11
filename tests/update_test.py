@@ -10,6 +10,7 @@ root = tempfile.mkdtemp(); tmp = os.path.join(root, "meal-prep"); os.mkdir(tmp)
 for f in ["index.html", "app.js", "core.js", "library.json", "sw.js", "manifest.webmanifest"]:
     shutil.copy(os.path.join(src, f), tmp)
 shutil.copytree(os.path.join(src, "icons"), os.path.join(tmp, "icons"))
+shutil.copytree(os.path.join(src, "fonts"), os.path.join(tmp, "fonts"))
 srv = subprocess.Popen([sys.executable, "-m", "http.server", "8799"], cwd=root, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 time.sleep(1)
 URL = "http://localhost:8799/meal-prep/"
@@ -47,7 +48,7 @@ try:
         pre = pg.evaluate("JSON.parse(localStorage.getItem('mealprep-v2-preupdate') || 'null')")
         check("pre-update copy saved", bool(pre) and "r9" in pre["plan"])
         pg.click("nav.tabs button[data-tab=more]")
-        check("new app files are served after the update", "Version 9.9.9" in pg.content())
+        check("new app files are served after the update", "version 9.9.9" in pg.content().lower())
         keys = sorted(pg.evaluate("caches.keys()"))
         check(f"only this app's old cache removed ({keys})", keys == ["mealprep-9.9.9", "other-site-v1"])
         b.close()
